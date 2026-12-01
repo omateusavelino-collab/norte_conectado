@@ -1,198 +1,195 @@
-"""Atualiza "Data de referencia" e "Atualizado em" nos HTMLs do Norte Conectado.
+"""Extrai do Power BI os cards do programa e de cada infovia e grava em data/bi_cards_infovias.json.
 
-REGRAS
-- Data de referencia = mes/ano informado pelo proprio Power BI (campo Atualizacao.MesAno).
-- Atualizado em      = data (Brasilia) em que os dados publicados mudaram pela ultima vez.
-  Se o BI nao trouxe nada novo, a data NAO muda.
-- Se o BI nao devolver um mes/ano valido, nada e alterado (mantem a ultima data valida).
-- Somente o texto das datas e alterado. Layout, scripts e demais dados ficam intactos.
+Roda DEPOIS de extrair_infovias.py (que gera o arquivo base) e ANTES de atualizar_datas.py.
+
+O que grava
+- programa_cards: atualizacao, km, pontos, consorciados, ufs, municipios   (consultas sem filtro de infovia)
+- <infovia>:      atualizacao, pontos, subprograma                          (consultas com filtro ID da Infovia)
+
+Regras
+- As consultas ficam em scripts/consultas_cards.json (somente configuracao).
+- Cada valor e identificado pelo filtro "ID da Infovia" e pelo nome do campo, nunca pela posicao.
+- "atualizacao" e normalizada para "Mes/AAAA" (ex.: Outubro/2026) quando o BI devolve mes e ano em
+  qualquer formato comum; se nao der para interpretar, o texto original e mantido e o log avisa.
+- Chaves que ja existem no JSON (km, ufs, localidades etc. vindas da tabela) NAO sao sobrescritas nas infovias.
+- extrair_infovias.py recria o JSON do zero a cada execucao. Por isso, qualquer campo de card que nao
+  puder ser lido agora e recuperado da ultima versao publicada (git HEAD), e o log avisa.
+- Falha em uma consulta nao derruba a execucao. Se nenhuma data de atualizacao estiver disponivel
+  (nem agora, nem na versao anterior), o log emite um aviso do GitHub Actions bem visivel.
 """
-import hashlib
 import json
 import re
+import subprocess
 import sys
-from datetime import datetime
+import unicodedata
 from pathlib import Path
-from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from extrair_pontos import fetch                                   # noqa: E402
+from gerar_cards_infovias import decodificar_dsr, _filtros, _num, _km_br, _infovia  # noqa: E402
 
 BASE = Path(__file__).resolve().parent
-REPO = BASE.parent
-DATA = REPO / 'data'
-CONTROLE = DATA / 'datas_atualizacao.json'
-PAGINAS = ['norte.html'] + [f'{i:02}.html' for i in range(9)]
-MESES = ('janeiro|fevereiro|marco|março|abril|maio|junho|julho|agosto|'
-         'setembro|outubro|novembro|dezembro')
-RE_MES_ANO = re.compile(rf'^\s*({MESES})\s*(de|/)\s*(\d{{4}})\s*$', re.I)
-# Chaves que mudam a cada execucao mesmo sem dado novo (nao entram na comparacao).
-VOLATEIS = {'gerado_em', 'timestamp', 'rootActivityId', 'metrics', 'jobIds', 'jobId'}
+DATA = BASE.parent / 'data'
+ARQ_BI = DATA / 'bi_cards_infovias.json'
+ARQ_CONSULTAS = BASE / 'consultas_cards.json'
+INFOVIAS = ['00', '01', '02', '03', '04', '05', '06', '07', '08']
+
+MESES = ['Janeiro', 'Fevereiro', 'Março', 'Abril', 'Maio', 'Junho',
+         'Julho', 'Agosto', 'Setembro', 'Outubro', 'Novembro', 'Dezembro']
 
 
+def _sem_acento(t):
+    return unicodedata.normalize('NFD', t).encode('ascii', 'ignore').decode().lower()
 
-# ---------- 1. Data de referencia vinda do BI ----------
-def data_referencia_bi():
-    """Mes/ano do BI (campo Atualizacao.MesAno), gravado por extrair_cards.py
-    em data/bi_cards_infovias.json -> programa_cards.atualizacao."""
-    arq = DATA / 'bi_cards_infovias.json'
-    if not arq.exists():
-        print('  bi_cards_infovias.json nao encontrado.')
+
+def normalizar_mes_ano(valor):
+    """'out/26', 'Outubro 2026', '10/2026', '2026-10', 'Atualizado em: Outubro de 2026' -> 'Outubro/2026'."""
+    if not isinstance(valor, str):
         return None
-    dados = json.loads(arq.read_text(encoding='utf-8'))
-    candidatos = [(dados.get('programa_cards') or {}).get('atualizacao')]
-    candidatos += [(dados.get(iv) or {}).get('atualizacao') for iv in ('00', '01', '02', '03', '04', '05', '06', '07', '08')]
-    meses = {'Janeiro': '01', 'Fevereiro': '02', 'Março': '03', 'Abril': '04', 'Maio': '05', 'Junho': '06',
-             'Julho': '07', 'Agosto': '08', 'Setembro': '09', 'Outubro': '10', 'Novembro': '11', 'Dezembro': '12'}
-    for valor in candidatos:
-        if not valor:
-            continue
-        valor = re.sub(r'^\s*atualizad[oa]s?\s+em:?\s*', '', str(valor), flags=re.I).strip()
-        m = RE_MES_ANO.match(valor)
+    s = re.sub(r'^\s*atualizad[oa]s?\s+em:?\s*', '', valor, flags=re.I).strip()
+    t = _sem_acento(s)
+    m = re.fullmatch(r'(\d{4})-(\d{1,2})(?:-\d{1,2})?(?:[t ].*)?', t)
+    if m:
+        mes, ano = int(m.group(2)), m.group(1)
+    else:
+        m = re.fullmatch(r'(?:\d{1,2}[/.\-])?(\d{1,2})[/.\-](\d{4}|\d{2})', t)
         if m:
-            mes = m.group(1).capitalize().replace('Marco', 'Março')
-            return f'{meses[mes]}/{m.group(3)}'   # ex.: 10/2026
-        print(f'  valor ignorado (nao e mes/ano): {valor!r}')
-    return None
+            mes, ano = int(m.group(1)), m.group(2)
+        else:
+            m = re.fullmatch(r'([a-z]{3,9})\.?\s*(?:de|/|-)?\s*(\d{4}|\d{2})', t)
+            if not m:
+                return None
+            abrev = [_sem_acento(x)[:3] for x in MESES]
+            if m.group(1)[:3] not in abrev:
+                return None
+            mes, ano = abrev.index(m.group(1)[:3]) + 1, m.group(2)
+    if not 1 <= mes <= 12:
+        return None
+    if len(ano) == 2:
+        ano = '20' + ano
+    return f'{MESES[mes - 1]}/{ano}'
 
 
-# ---------- 2. Atualizado em: so muda quando os dados mudam ----------
-def _limpo(obj):
-    if isinstance(obj, dict):
-        return {k: _limpo(v) for k, v in obj.items() if k not in VOLATEIS}
-    if isinstance(obj, list):
-        return [_limpo(v) for v in obj]
-    return obj
+def _valor_unico(resposta):
+    linhas = decodificar_dsr(resposta)
+    if len(linhas) != 1:
+        raise ValueError(f'esperado 1 valor, veio {len(linhas)}')
+    return next(iter(linhas[0].values()))
 
 
-def assinatura_dados(referencia):
-    h = hashlib.sha256()
-    for nome in ('pontos_acesso.json', 'consultas_infovias.json', 'bi_cards_infovias.json'):
-        arq = DATA / nome
-        if arq.exists():
-            conteudo = _limpo(json.loads(arq.read_text(encoding='utf-8')))
-            h.update(json.dumps(conteudo, sort_keys=True, ensure_ascii=False).encode())
-    h.update((referencia or '').encode())
-    return h.hexdigest()
+def _inteiro(v):
+    n = _num(v)
+    return None if n is None or n < 0 else int(round(n))
 
 
-# ---------- 3. Aplicacao nos HTMLs (fora de <script>/<style>) ----------
-TAG = r'(?:\s|<[^>]+>)*'
-RE_DATA_VALOR = re.compile(r'(?:--|\d{1,2})/\d{1,2}/\d{2,4}|' + rf'(?:{MESES})', re.I)
+CAMPOS_IV = ('atualizacao', 'pontos', 'subprograma')
 
 
-def _trocar_fora_de_codigo(html, func):
-    partes = re.split(r'(<script\b.*?</script>|<style\b.*?</style>)', html, flags=re.S | re.I)
-    total = 0
-    for i in range(0, len(partes), 2):
-        partes[i], n = func(partes[i])
-        total += n
-    return ''.join(partes), total
+def ultima_versao_publicada():
+    """data/bi_cards_infovias.json como esta no commit atual (antes de extrair_infovias recriar o arquivo)."""
+    try:
+        r = subprocess.run(['git', 'show', 'HEAD:data/bi_cards_infovias.json'], cwd=BASE.parent,
+                           capture_output=True, timeout=30)
+        return json.loads(r.stdout.decode('utf-8')) if r.returncode == 0 else {}
+    except Exception:
+        return {}
 
 
-def _por_rotulo(rotulo, novo):
-    padrao = re.compile(rf'({rotulo}\s*:?{TAG})([^<]+?)(\s*<)', re.I)
-
-    def f(trecho):
-        n = 0
-
-        def sub(m):
-            nonlocal n
-            if not RE_DATA_VALOR.search(m.group(2)):   # so troca se o valor atual for data
-                return m.group(0)
-            n += 1
-            return m.group(1) + novo + m.group(3)
-        return padrao.sub(sub, trecho), n
-    return f
-
-
-def _por_classe(novo):
-    padrao = re.compile(r'(<[^>]*class="[^"]*\bref-date-value\b[^"]*"[^>]*>)([^<]*)(<)', re.I)
-
-    def f(trecho):
-        return padrao.subn(lambda m: m.group(1) + novo + m.group(3), trecho)
-    return f
-
-
-# O pacote v3 tinha um trecho que regravava a data com o valor fixo da captura.
-RE_DATA_FIXA_V3 = re.compile(r"\s*document\.querySelectorAll\('\.ref-date-value'\)\.forEach\(e=>setText\(e,String\(d\.atualizacao[^\n]*?\)\)\);")
-
-
-def aplicar(pagina, referencia, atualizado):
-    html = pagina.read_text(encoding='utf-8')
-    html, removido = RE_DATA_FIXA_V3.subn('', html)
-    r1 = r2 = r3 = 0
-    if referencia:
-        html, r1 = _trocar_fora_de_codigo(html, _por_classe(referencia))
-        if r1 == 0:
-            html, r2 = _trocar_fora_de_codigo(html, _por_rotulo(r'Data\s+de\s+refer(?:ê|&ecirc;|e)ncia', referencia))
-    html, r3 = _trocar_fora_de_codigo(html, _por_rotulo(r'Atualizado\s+em', atualizado))
-    pagina.write_text(html, encoding='utf-8')
-    return {'data_referencia': r1 + r2, 'atualizado_em': r3, 'trava_v3_removida': bool(removido)}
+def ler_consultas():
+    configs = json.loads(ARQ_CONSULTAS.read_text(encoding='utf-8'))
+    if not isinstance(configs, list):
+        raise RuntimeError('scripts/consultas_cards.json deve ser uma LISTA de consultas.')
+    prog, ivs, avisos = {}, {iv: {} for iv in INFOVIAS}, []
+    for i, cfg in enumerate(configs, 1):
+        campo = cfg['campos'][0]
+        alvo_iv = _infovia(_filtros(cfg).get('ID da Infovia'))
+        if _filtros(cfg).get('ID da Infovia') and alvo_iv not in ivs:
+            continue                                   # infovia fora da lista conhecida
+        try:
+            data = fetch(cfg, json.loads(json.dumps(cfg['payload'])))
+            bruto = _valor_unico(data)
+        except Exception as erro:                      # uma consulta ruim nao derruba as demais
+            avisos.append(f"{cfg['id']} ({campo}, {'infovia ' + alvo_iv if alvo_iv else 'programa'}): {str(erro)[:140]}")
+            continue
+        destino = ivs[alvo_iv] if alvo_iv else prog
+        nome = campo.split('.', 1)[-1]
+        if nome == 'MêsAno':
+            norm = normalizar_mes_ano(bruto) if isinstance(bruto, str) else None
+            if norm is None and bruto not in (None, ''):
+                avisos.append(f"{cfg['id']} (MêsAno): formato nao reconhecido {bruto!r}; mantido como veio.")
+            if bruto not in (None, ''):
+                destino.setdefault('atualizacao', norm or str(bruto).strip())
+        elif nome == 'Qtd pontos de acesso':
+            v = _inteiro(bruto)
+            if v is not None:
+                destino['pontos'] = v
+        elif nome == 'Programas-Concat':
+            if isinstance(bruto, str) and bruto.strip():
+                destino['subprograma'] = bruto.strip()
+        elif not alvo_iv:                              # totais do programa (pagina norte)
+            if nome == 'Quantidade de quilômetros de fibra':
+                n = _num(bruto)
+                if n is not None and n > 0:
+                    destino['km'] = _km_br(n)
+            elif nome == 'Qtd Consorciados':
+                v = _inteiro(bruto)
+                if v is not None:
+                    destino['consorciados'] = v
+            elif nome == "Qtd UF's Atendidas":
+                v = _inteiro(bruto)
+                if v is not None:
+                    destino['ufs'] = v
+            elif nome == 'Qtd Municipios Atendidos':
+                v = _inteiro(bruto)
+                if v is not None:
+                    destino['municipios'] = v
+    return prog, ivs, avisos
 
 
 def main():
-    agora = datetime.now(ZoneInfo('America/Sao_Paulo'))
-    anterior = json.loads(CONTROLE.read_text(encoding='utf-8')) if CONTROLE.exists() else {}
+    if not ARQ_BI.exists():
+        raise RuntimeError('data/bi_cards_infovias.json nao existe. Rode scripts/extrair_infovias.py antes.')
+    bi = json.loads(ARQ_BI.read_text(encoding='utf-8'))
+    prog, ivs, avisos = ler_consultas()
 
-    print('Buscando data de referencia no BI...')
-    mes_ano = data_referencia_bi()                     # ex.: '10/2026'
-    mes_ano_anterior = anterior.get('bi_mes_ano')
-    if not mes_ano_anterior and anterior.get('data_referencia'):
-        # Migracao da versao antiga, que gravava '--/10/26'
-        m = re.match(r'^(?:--|\d{2})/(\d{2})/(\d{2,4})$', anterior['data_referencia'])
-        if m:
-            mes_ano_anterior = f"{m.group(1)}/{m.group(2) if len(m.group(2)) == 4 else '20' + m.group(2)}"
-            anterior['data_referencia'] = f'--/{mes_ano_anterior}'
-
-    if not mes_ano:
-        mes_ano = mes_ano_anterior
-        referencia = anterior.get('data_referencia')
-        print('  AVISO: BI nao devolveu mes/ano valido. Mantida a ultima data valida:', referencia)
-    elif mes_ano == mes_ano_anterior and anterior.get('data_referencia', '').endswith(mes_ano):
-        referencia = anterior['data_referencia']
-        print('  BI sem mudanca de mes/ano -> Data de referencia mantida:', referencia)
-    elif mes_ano_anterior is None:
-        # Primeira execucao: nao se sabe em que dia o BI mudou para este mes.
-        referencia = f'--/{mes_ano}'
-        print('  Primeira leitura do BI -> dia desconhecido:', referencia)
-    else:
-        # BI mudou de mes/ano nesta execucao: o dia e o da deteccao,
-        # desde que esteja no mesmo mes informado pelo BI. Caso contrario, fica '--'.
-        hoje = agora.strftime('%d/%m/%Y')
-        referencia = hoje if hoje.endswith(mes_ano) else f'--/{mes_ano}'
-        print(f'  BI mudou de {mes_ano_anterior} para {mes_ano} -> Data de referencia:', referencia)
-
-    assinatura = assinatura_dados(mes_ano)
-    if assinatura != anterior.get('assinatura_dados'):
-        atualizado = agora.strftime('%d/%m/%Y')
-        print('  Dados mudaram -> "Atualizado em" =', atualizado)
-    else:
-        atualizado = anterior.get('atualizado_em') or agora.strftime('%d/%m/%Y')
-        print('  Sem dados novos -> "Atualizado em" mantido:', atualizado)
-
-    relatorio = {}
-    for nome in PAGINAS:
-        # Procura a pagina em qualquer pasta do repositorio (exceto .git).
-        achadas = [p for p in REPO.rglob(nome) if '.git' not in p.parts]
-        if not achadas:
-            print(f'  AVISO: {nome} nao encontrado no repositorio.')
-            relatorio[nome] = 'arquivo nao encontrado'
+    publicado = ultima_versao_publicada()
+    recuperados = []
+    base_prog = {**(publicado.get('programa_cards') or {}), **(bi.get('programa_cards') or {})}
+    novo_prog = {**base_prog, **prog}
+    recuperados += [f'programa_cards.{k}' for k in base_prog if k not in prog]
+    bi['programa_cards'] = novo_prog
+    for iv in INFOVIAS:
+        if iv not in bi or not isinstance(bi[iv], dict):
             continue
-        for pagina in achadas:
-            rel = str(pagina.relative_to(REPO))
-            res = aplicar(pagina, referencia, atualizado)
-            relatorio[rel] = res
-            aviso = '' if (res['data_referencia'] or res['atualizado_em']) else '  <- NENHUM campo de data encontrado'
-            print(f"  {rel}: referencia={res['data_referencia']} atualizado_em={res['atualizado_em']}{aviso}")
-        continue
+        antigo = publicado.get(iv) or {}
+        for k in CAMPOS_IV:
+            if k in ivs[iv]:
+                bi[iv][k] = ivs[iv][k]
+            elif bi[iv].get(k) is None and antigo.get(k) is not None:
+                bi[iv][k] = antigo[k]
+                recuperados.append(f'{iv}.{k}')
 
-    CONTROLE.write_text(json.dumps({
-        'data_referencia': referencia,
-        'bi_mes_ano': mes_ano,
-        'atualizado_em': atualizado,
-        'assinatura_dados': assinatura,
-        'verificado_em': agora.isoformat(timespec='seconds'),
-        'paginas': relatorio,
-    }, ensure_ascii=False, indent=2), encoding='utf-8')
-    print('Concluido. Detalhes em data/datas_atualizacao.json')
+    texto = json.dumps(bi, ensure_ascii=False, indent=2)
+    tmp = ARQ_BI.with_suffix('.tmp')
+    tmp.write_text(texto, encoding='utf-8')
+    tmp.replace(ARQ_BI)
+
+    pc = bi['programa_cards']
+    print('programa_cards:', json.dumps(pc, ensure_ascii=False))
+    print('atualizacao por infovia:', {iv: bi.get(iv, {}).get('atualizacao') for iv in INFOVIAS})
+    print('pontos por infovia:', {iv: bi.get(iv, {}).get('pontos') for iv in INFOVIAS})
+    for a in avisos[:8]:
+        print('  AVISO:', a)
+    if len(avisos) > 8:
+        print(f'  ... e mais {len(avisos) - 8} aviso(s) semelhantes.')
+    if recuperados:
+        print(f'  Recuperados da ultima versao publicada ({len(recuperados)}):', ', '.join(recuperados[:12]),
+              '...' if len(recuperados) > 12 else '')
+    if not any([pc.get('atualizacao')] + [bi.get(iv, {}).get('atualizacao') for iv in INFOVIAS]):
+        print('::warning::Nenhuma data de atualizacao (Atualização.MêsAno) foi lida do Power BI. '
+              'A Data de referencia do Norte Conectado nao sera atualizada.')
+    if avisos:
+        print(f'::warning::{len(avisos)} consulta(s) de cards falharam; campos ausentes foram recuperados da ultima versao publicada quando existiam.')
 
 
 if __name__ == '__main__':
