@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-21T21:37:42.352229+00:00",
+  "gerado_em": "2026-12-22T07:28:41.973338+00:00",
   "consultas": [
     {
       "id": "71a58d6da274",
@@ -20,8 +20,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:02.861Z",
-        "rootActivityId": "a48e141c-0706-45ee-b2b0-a8b3ce4845a3",
+        "timestamp": "2026-12-22T07:27:51.045Z",
+        "rootActivityId": "0bb7bc72-d9a7-41ff-9e99-950ca8848316",
         "descriptor": {
           "Select": [
             {
@@ -83,38 +83,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "8273a45b-b63c-4782-9bd4-d7dc0e7a0bd3",
+              "Id": "3ed3a988-338b-43ef-92e5-df6120a62ed6",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:02.8617256Z",
-              "End": "2026-12-21T21:37:02.8773533Z"
+              "Start": "2026-12-22T07:27:51.0450829Z",
+              "End": "2026-12-22T07:27:51.0763624Z"
             },
             {
-              "Id": "9ec6c7b9-aa27-490a-ad6d-986d850074d2",
-              "ParentId": "8273a45b-b63c-4782-9bd4-d7dc0e7a0bd3",
+              "Id": "3f0eb4f6-99cf-43fb-9f74-e009751c2cd7",
+              "ParentId": "3ed3a988-338b-43ef-92e5-df6120a62ed6",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:02.8617256Z",
-              "End": "2026-12-21T21:37:02.8773533Z",
+              "Start": "2026-12-22T07:27:51.0450829Z",
+              "End": "2026-12-22T07:27:51.0607088Z",
               "Metrics": {
                 "RowCount": 3
               }
             },
             {
-              "Id": "B0DA541C-8408-41C3-A392-9E33FDFAABC2",
-              "ParentId": "9ec6c7b9-aa27-490a-ad6d-986d850074d2",
+              "Id": "53342EC7-BA5B-44BC-9CB3-CB98C374D8ED",
+              "ParentId": "3f0eb4f6-99cf-43fb-9f74-e009751c2cd7",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:02.883Z",
-              "End": "2026-12-21T21:37:02.887Z"
+              "Start": "2026-12-22T07:27:51.07Z",
+              "End": "2026-12-22T07:27:51.073Z"
             },
             {
-              "Id": "96AA7B66-0B23-444A-AE68-6E7A9C2C9865",
-              "ParentId": "B0DA541C-8408-41C3-A392-9E33FDFAABC2",
+              "Id": "FA433319-7FDB-4AE1-92B5-DB8F1C5FA3B0",
+              "ParentId": "53342EC7-BA5B-44BC-9CB3-CB98C374D8ED",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:02.887Z",
-              "End": "2026-12-21T21:37:02.887Z"
+              "Start": "2026-12-22T07:27:51.073Z",
+              "End": "2026-12-22T07:27:51.073Z"
             }
           ]
         },
@@ -186,8 +186,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:03.487Z",
-        "rootActivityId": "80850ba2-f4b4-4370-9b19-725328c94217",
+        "timestamp": "2026-12-22T07:27:51.733Z",
+        "rootActivityId": "4cd9d757-342b-4cb7-addb-3328d41c4f8a",
         "descriptor": {
           "Select": [
             {
@@ -203,38 +203,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "e971832e-da54-434b-a7d1-ae5216c0f282",
+              "Id": "74a9d872-a7f9-4445-b2a7-c81ed669c081",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:03.4872269Z",
-              "End": "2026-12-21T21:37:03.5184656Z"
+              "Start": "2026-12-22T07:27:51.7336103Z",
+              "End": "2026-12-22T07:27:51.7492224Z"
             },
             {
-              "Id": "ac4bae76-60a8-459d-ba6a-66be55c986ba",
-              "ParentId": "e971832e-da54-434b-a7d1-ae5216c0f282",
+              "Id": "ddce41b8-f6f0-4b78-b4cb-6c650970c8ed",
+              "ParentId": "74a9d872-a7f9-4445-b2a7-c81ed669c081",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:03.5028376Z",
-              "End": "2026-12-21T21:37:03.5184656Z",
+              "Start": "2026-12-22T07:27:51.7336103Z",
+              "End": "2026-12-22T07:27:51.7492224Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "3A174C96-3E2D-4B0E-BA21-0A2B0D542C36",
-              "ParentId": "ac4bae76-60a8-459d-ba6a-66be55c986ba",
+              "Id": "3BABC37F-7EB5-4571-A1FE-6CF63EA9B90B",
+              "ParentId": "ddce41b8-f6f0-4b78-b4cb-6c650970c8ed",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:03.517Z",
-              "End": "2026-12-21T21:37:03.52Z"
+              "Start": "2026-12-22T07:27:51.757Z",
+              "End": "2026-12-22T07:27:51.76Z"
             },
             {
-              "Id": "10389145-96C0-4372-B03A-F5B36AB8D609",
-              "ParentId": "3A174C96-3E2D-4B0E-BA21-0A2B0D542C36",
+              "Id": "21495891-7FE4-45D3-965D-F8ECA96B0C2B",
+              "ParentId": "3BABC37F-7EB5-4571-A1FE-6CF63EA9B90B",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:03.52Z",
-              "End": "2026-12-21T21:37:03.52Z"
+              "Start": "2026-12-22T07:27:51.76Z",
+              "End": "2026-12-22T07:27:51.76Z"
             }
           ]
         },
@@ -293,8 +293,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:04.096Z",
-        "rootActivityId": "62741fec-dde8-4d3c-97db-f6835c359ab0",
+        "timestamp": "2026-12-22T07:27:52.515Z",
+        "rootActivityId": "1c28c8d0-f838-46f4-8399-fd239ccc326d",
         "descriptor": {
           "Select": [
             {
@@ -356,38 +356,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "fa69c3cc-43fd-450d-a2d5-113a49a2543e",
+              "Id": "b28965dc-9dc7-4e1f-a013-ef0f66fe4866",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:04.0966737Z",
-              "End": "2026-12-21T21:37:04.1279195Z"
+              "Start": "2026-12-22T07:27:52.5150521Z",
+              "End": "2026-12-22T07:27:52.5463067Z"
             },
             {
-              "Id": "ebdba955-eabe-4a20-ab0c-508e48d24fab",
-              "ParentId": "fa69c3cc-43fd-450d-a2d5-113a49a2543e",
+              "Id": "cc0fe526-ba9e-45c7-bbc9-b1b0c6db9749",
+              "ParentId": "b28965dc-9dc7-4e1f-a013-ef0f66fe4866",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:04.1122931Z",
-              "End": "2026-12-21T21:37:04.1279195Z",
+              "Start": "2026-12-22T07:27:52.5150521Z",
+              "End": "2026-12-22T07:27:52.5463067Z",
               "Metrics": {
                 "RowCount": 3
               }
             },
             {
-              "Id": "D73957D8-7A05-4E4C-BD7D-87E2A642C611",
-              "ParentId": "ebdba955-eabe-4a20-ab0c-508e48d24fab",
+              "Id": "5D818590-0BFB-4398-A0DA-7B07A4A3EE99",
+              "ParentId": "cc0fe526-ba9e-45c7-bbc9-b1b0c6db9749",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:04.127Z",
-              "End": "2026-12-21T21:37:04.13Z"
+              "Start": "2026-12-22T07:27:52.543Z",
+              "End": "2026-12-22T07:27:52.547Z"
             },
             {
-              "Id": "0DB9E10F-B391-4E28-A6BB-8AD52A9AD689",
-              "ParentId": "D73957D8-7A05-4E4C-BD7D-87E2A642C611",
+              "Id": "A042A3D3-4A21-48D1-AEF8-9BF169405D5C",
+              "ParentId": "5D818590-0BFB-4398-A0DA-7B07A4A3EE99",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:04.13Z",
-              "End": "2026-12-21T21:37:04.13Z"
+              "Start": "2026-12-22T07:27:52.543Z",
+              "End": "2026-12-22T07:27:52.547Z"
             }
           ]
         },
@@ -459,8 +459,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:04.722Z",
-        "rootActivityId": "6e7602ed-fd7e-4836-a734-97b21b720dc0",
+        "timestamp": "2026-12-22T07:27:53.28Z",
+        "rootActivityId": "9dd4f5d6-19e2-46a1-942a-8ba40d3c081d",
         "descriptor": {
           "Select": [
             {
@@ -476,38 +476,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "79f5859e-13b4-434c-a35f-5e8d6c82c832",
+              "Id": "7df60c37-6017-42b1-b8d3-c60c291b12d2",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:04.7220073Z",
-              "End": "2026-12-21T21:37:04.7376554Z"
+              "Start": "2026-12-22T07:27:53.2808047Z",
+              "End": "2026-12-22T07:27:53.3065184Z"
             },
             {
-              "Id": "51cb7944-44d1-4a76-b014-9d7ff9826b51",
-              "ParentId": "79f5859e-13b4-434c-a35f-5e8d6c82c832",
+              "Id": "8ed43719-679b-40c3-b958-25a89d56909e",
+              "ParentId": "7df60c37-6017-42b1-b8d3-c60c291b12d2",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:04.7220073Z",
-              "End": "2026-12-21T21:37:04.7376554Z",
+              "Start": "2026-12-22T07:27:53.2808047Z",
+              "End": "2026-12-22T07:27:53.3065184Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "968EDAF7-4736-4FEC-829C-360431263B3C",
-              "ParentId": "51cb7944-44d1-4a76-b014-9d7ff9826b51",
+              "Id": "7A33E8EE-C73E-4A86-BC51-95863492B088",
+              "ParentId": "8ed43719-679b-40c3-b958-25a89d56909e",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:04.743Z",
-              "End": "2026-12-21T21:37:04.743Z"
+              "Start": "2026-12-22T07:27:53.303Z",
+              "End": "2026-12-22T07:27:53.307Z"
             },
             {
-              "Id": "377F5665-0EC8-4829-875E-F24D19EF03AE",
-              "ParentId": "968EDAF7-4736-4FEC-829C-360431263B3C",
+              "Id": "84E7C3D2-5774-4E2F-ADEB-A52338DCF571",
+              "ParentId": "7A33E8EE-C73E-4A86-BC51-95863492B088",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:04.743Z",
-              "End": "2026-12-21T21:37:04.743Z"
+              "Start": "2026-12-22T07:27:53.307Z",
+              "End": "2026-12-22T07:27:53.307Z"
             }
           ]
         },
@@ -654,8 +654,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:05.347Z",
-        "rootActivityId": "569fc1c2-3def-46f2-8dd6-1b97bc9bd2bf",
+        "timestamp": "2026-12-22T07:27:53.984Z",
+        "rootActivityId": "8df2e74d-d5a5-4222-8da4-6466f4d05f8b",
         "descriptor": {
           "Select": [
             {
@@ -790,38 +790,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "a4ecb641-c8a2-4648-b542-775bde627aa0",
+              "Id": "29c95bfd-a558-4a8a-b93f-ea2fffb68eb8",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:05.3470503Z",
-              "End": "2026-12-21T21:37:05.3626772Z"
+              "Start": "2026-12-22T07:27:53.9847455Z",
+              "End": "2026-12-22T07:27:54.0159968Z"
             },
             {
-              "Id": "353c38f4-2e20-4549-a2a0-10de079fdade",
-              "ParentId": "a4ecb641-c8a2-4648-b542-775bde627aa0",
+              "Id": "0828f094-7b16-40e0-a961-55cb63c3e649",
+              "ParentId": "29c95bfd-a558-4a8a-b93f-ea2fffb68eb8",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:05.3470503Z",
-              "End": "2026-12-21T21:37:05.3626772Z",
+              "Start": "2026-12-22T07:27:53.9847455Z",
+              "End": "2026-12-22T07:27:54.0159968Z",
               "Metrics": {
                 "RowCount": 9
               }
             },
             {
-              "Id": "A7805CBE-CDED-4AF9-992F-50D20DA7BB82",
-              "ParentId": "353c38f4-2e20-4549-a2a0-10de079fdade",
+              "Id": "F18DA393-8BE7-4A9B-B640-3791F3CCC220",
+              "ParentId": "0828f094-7b16-40e0-a961-55cb63c3e649",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:05.367Z",
-              "End": "2026-12-21T21:37:05.37Z"
+              "Start": "2026-12-22T07:27:54.01Z",
+              "End": "2026-12-22T07:27:54.017Z"
             },
             {
-              "Id": "C607428B-946B-438A-956C-BFC1863103FD",
-              "ParentId": "A7805CBE-CDED-4AF9-992F-50D20DA7BB82",
+              "Id": "B6DA803A-7F05-4706-A65B-59E7E7E28262",
+              "ParentId": "F18DA393-8BE7-4A9B-B640-3791F3CCC220",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:05.37Z",
-              "End": "2026-12-21T21:37:05.37Z"
+              "Start": "2026-12-22T07:27:54.017Z",
+              "End": "2026-12-22T07:27:54.017Z"
             }
           ]
         },
@@ -1041,8 +1041,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:06.05Z",
-        "rootActivityId": "a65fa99e-e213-429f-8ac1-ec3553e4c417",
+        "timestamp": "2026-12-22T07:27:54.829Z",
+        "rootActivityId": "5f421e4f-1f9b-41bd-afe3-9413e8a887aa",
         "descriptor": {
           "Select": [
             {
@@ -1058,38 +1058,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "27bb75b2-d7c4-4ad6-baf7-ed4a42401b1a",
+              "Id": "24e956b6-9233-447f-8334-314b6ea90faa",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:06.0508867Z",
-              "End": "2026-12-21T21:37:06.0821379Z"
+              "Start": "2026-12-22T07:27:54.8294904Z",
+              "End": "2026-12-22T07:27:54.8451122Z"
             },
             {
-              "Id": "f0edd8a7-7f32-4db4-b0c7-75de170e8aa3",
-              "ParentId": "27bb75b2-d7c4-4ad6-baf7-ed4a42401b1a",
+              "Id": "0e0c9d7a-039c-4880-a119-77ebe74bd914",
+              "ParentId": "24e956b6-9233-447f-8334-314b6ea90faa",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:06.0508867Z",
-              "End": "2026-12-21T21:37:06.066515Z",
+              "Start": "2026-12-22T07:27:54.8294904Z",
+              "End": "2026-12-22T07:27:54.8451122Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "53D8568E-7D05-41EA-9224-264E71BBF914",
-              "ParentId": "f0edd8a7-7f32-4db4-b0c7-75de170e8aa3",
+              "Id": "1A4209C8-3744-4B01-8666-837713CB41BC",
+              "ParentId": "0e0c9d7a-039c-4880-a119-77ebe74bd914",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:06.077Z",
-              "End": "2026-12-21T21:37:06.077Z"
+              "Start": "2026-12-22T07:27:54.847Z",
+              "End": "2026-12-22T07:27:54.85Z"
             },
             {
-              "Id": "412BFCA9-5AC9-4A40-A02B-812E548D523A",
-              "ParentId": "53D8568E-7D05-41EA-9224-264E71BBF914",
+              "Id": "ACBED704-E473-4093-9C7B-E0422E17C436",
+              "ParentId": "1A4209C8-3744-4B01-8666-837713CB41BC",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:06.077Z",
-              "End": "2026-12-21T21:37:06.077Z"
+              "Start": "2026-12-22T07:27:54.85Z",
+              "End": "2026-12-22T07:27:54.85Z"
             }
           ]
         },
@@ -10032,8 +10032,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:06.692Z",
-        "rootActivityId": "b7b148f1-d5cd-4727-8f43-d51a6e752523",
+        "timestamp": "2026-12-22T07:27:55.628Z",
+        "rootActivityId": "49ec7ae8-c6d1-4bf3-9460-9ec7aec41b0c",
         "descriptor": {
           "Select": [
             {
@@ -10194,38 +10194,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "3ee053e3-5796-491a-a53e-3369e846f0d1",
+              "Id": "ad170a60-08c4-4d6e-84dc-c796c0cd6fbf",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:06.6921281Z",
-              "End": "2026-12-21T21:37:06.754632Z"
+              "Start": "2026-12-22T07:27:55.6283859Z",
+              "End": "2026-12-22T07:27:55.6908731Z"
             },
             {
-              "Id": "18fcdaf5-dc81-41ea-a859-e741f744751d",
-              "ParentId": "3ee053e3-5796-491a-a53e-3369e846f0d1",
+              "Id": "5450f57e-e075-463d-949a-3a6518dd6e21",
+              "ParentId": "ad170a60-08c4-4d6e-84dc-c796c0cd6fbf",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:06.6921281Z",
-              "End": "2026-12-21T21:37:06.7233768Z",
+              "Start": "2026-12-22T07:27:55.6440009Z",
+              "End": "2026-12-22T07:27:55.67525Z",
               "Metrics": {
                 "RowCount": 1111
               }
             },
             {
-              "Id": "695DC626-108D-4410-8AA5-6ECBACCE73E8",
-              "ParentId": "18fcdaf5-dc81-41ea-a859-e741f744751d",
+              "Id": "4C411C1A-75E3-42D6-8B98-027644EC43EB",
+              "ParentId": "5450f57e-e075-463d-949a-3a6518dd6e21",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:06.713Z",
-              "End": "2026-12-21T21:37:06.72Z"
+              "Start": "2026-12-22T07:27:55.66Z",
+              "End": "2026-12-22T07:27:55.67Z"
             },
             {
-              "Id": "30235751-D59E-437A-B2F3-A5600857D222",
-              "ParentId": "695DC626-108D-4410-8AA5-6ECBACCE73E8",
+              "Id": "4CEC83C7-1C50-4DFB-9CD6-E4312EC93437",
+              "ParentId": "4C411C1A-75E3-42D6-8B98-027644EC43EB",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:06.72Z",
-              "End": "2026-12-21T21:37:06.72Z"
+              "Start": "2026-12-22T07:27:55.667Z",
+              "End": "2026-12-22T07:27:55.67Z"
             }
           ]
         },
@@ -19371,8 +19371,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:07.568Z",
-        "rootActivityId": "48ff7bac-d67d-447d-a920-ea25390709e7",
+        "timestamp": "2026-12-22T07:27:56.707Z",
+        "rootActivityId": "9c212ceb-73a5-4665-83a1-85d523472773",
         "descriptor": {
           "Select": [
             {
@@ -19388,38 +19388,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "a526ca98-02eb-41d6-a235-f042c97275ac",
+              "Id": "186ef61f-9a98-4183-b373-b909241ad70d",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:07.5683794Z",
-              "End": "2026-12-21T21:37:07.599629Z"
+              "Start": "2026-12-22T07:27:56.7072069Z",
+              "End": "2026-12-22T07:27:56.7384571Z"
             },
             {
-              "Id": "2e619d7c-377e-44d4-95a7-81e86ca878e3",
-              "ParentId": "a526ca98-02eb-41d6-a235-f042c97275ac",
+              "Id": "f734bc3d-8181-4b90-8680-5aaf0ee1bb4a",
+              "ParentId": "186ef61f-9a98-4183-b373-b909241ad70d",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:07.5683794Z",
-              "End": "2026-12-21T21:37:07.599629Z",
+              "Start": "2026-12-22T07:27:56.7072069Z",
+              "End": "2026-12-22T07:27:56.7384571Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "225BB800-DCCC-472D-AE9C-581778F0BB62",
-              "ParentId": "2e619d7c-377e-44d4-95a7-81e86ca878e3",
+              "Id": "4DF3331F-90CC-427B-B69C-22671B1F1106",
+              "ParentId": "f734bc3d-8181-4b90-8680-5aaf0ee1bb4a",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:07.597Z",
-              "End": "2026-12-21T21:37:07.597Z"
+              "Start": "2026-12-22T07:27:56.743Z",
+              "End": "2026-12-22T07:27:56.747Z"
             },
             {
-              "Id": "149CBF61-50C5-4039-AF26-4AF3ADCAC8D5",
-              "ParentId": "225BB800-DCCC-472D-AE9C-581778F0BB62",
+              "Id": "E344ED41-F1F9-454D-B39D-F975D87B5A1A",
+              "ParentId": "4DF3331F-90CC-427B-B69C-22671B1F1106",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:07.597Z",
-              "End": "2026-12-21T21:37:07.597Z"
+              "Start": "2026-12-22T07:27:56.747Z",
+              "End": "2026-12-22T07:27:56.747Z"
             }
           ]
         },
@@ -19472,8 +19472,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:08.147Z",
-        "rootActivityId": "209ea865-468e-4ad6-8763-36143ca6b1d4",
+        "timestamp": "2026-12-22T07:27:57.489Z",
+        "rootActivityId": "24f5ded5-1ca7-4233-951c-96bef12570ba",
         "descriptor": {
           "Select": [
             {
@@ -19488,38 +19488,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "44b7a408-d8b5-441e-95b7-159a279595c3",
+              "Id": "965dcf56-ce61-4a62-8190-a26301149bb8",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:08.1475679Z",
-              "End": "2026-12-21T21:37:08.178817Z"
+              "Start": "2026-12-22T07:27:57.4896403Z",
+              "End": "2026-12-22T07:27:57.5208857Z"
             },
             {
-              "Id": "0f694c88-d6bc-4de2-bd42-d4495a66d41e",
-              "ParentId": "44b7a408-d8b5-441e-95b7-159a279595c3",
+              "Id": "73ca7d3f-d283-4b40-ba5a-fc02f87ec383",
+              "ParentId": "965dcf56-ce61-4a62-8190-a26301149bb8",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:08.1475679Z",
-              "End": "2026-12-21T21:37:08.178817Z",
+              "Start": "2026-12-22T07:27:57.4896403Z",
+              "End": "2026-12-22T07:27:57.5208857Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "FFCBE254-AE21-47A8-BF36-F347921C4685",
-              "ParentId": "0f694c88-d6bc-4de2-bd42-d4495a66d41e",
+              "Id": "52CAC30A-4E63-4ACE-949A-A637A5C43F62",
+              "ParentId": "73ca7d3f-d283-4b40-ba5a-fc02f87ec383",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:08.177Z",
-              "End": "2026-12-21T21:37:08.18Z"
+              "Start": "2026-12-22T07:27:57.517Z",
+              "End": "2026-12-22T07:27:57.52Z"
             },
             {
-              "Id": "310731AF-5530-426F-A052-DC0D2BA5D1EE",
-              "ParentId": "FFCBE254-AE21-47A8-BF36-F347921C4685",
+              "Id": "64087712-8895-4A89-BAE0-A4E1AEAC567C",
+              "ParentId": "52CAC30A-4E63-4ACE-949A-A637A5C43F62",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:08.177Z",
-              "End": "2026-12-21T21:37:08.18Z"
+              "Start": "2026-12-22T07:27:57.52Z",
+              "End": "2026-12-22T07:27:57.52Z"
             }
           ]
         },
@@ -19572,8 +19572,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:08.742Z",
-        "rootActivityId": "88e91bee-e7ec-4e5e-8fb1-d645915a5e6b",
+        "timestamp": "2026-12-22T07:27:58.287Z",
+        "rootActivityId": "aff0310b-b4c2-44b3-9a1c-380210f69caa",
         "descriptor": {
           "Select": [
             {
@@ -19589,38 +19589,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "344c8b97-c876-4b8c-b02c-9b5e74416c33",
+              "Id": "6142dcb7-eefa-4f9b-8d84-f94b972b7b2b",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:08.742333Z",
-              "End": "2026-12-21T21:37:08.7735828Z"
+              "Start": "2026-12-22T07:27:58.2870389Z",
+              "End": "2026-12-22T07:27:58.3188129Z"
             },
             {
-              "Id": "ce22f179-6f62-41cd-bdb0-9ce585f67061",
-              "ParentId": "344c8b97-c876-4b8c-b02c-9b5e74416c33",
+              "Id": "c14f8ed3-d2c1-4dcb-a384-9a0fc6af6127",
+              "ParentId": "6142dcb7-eefa-4f9b-8d84-f94b972b7b2b",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:08.7579534Z",
-              "End": "2026-12-21T21:37:08.7735828Z",
+              "Start": "2026-12-22T07:27:58.2870389Z",
+              "End": "2026-12-22T07:27:58.3188129Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "3B6A5A90-909F-4AE1-A7B6-CBF99568BB57",
-              "ParentId": "ce22f179-6f62-41cd-bdb0-9ce585f67061",
+              "Id": "16930CAE-C5CF-4B84-8412-01FF2A52CF6C",
+              "ParentId": "c14f8ed3-d2c1-4dcb-a384-9a0fc6af6127",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:08.773Z",
-              "End": "2026-12-21T21:37:08.777Z"
+              "Start": "2026-12-22T07:27:58.317Z",
+              "End": "2026-12-22T07:27:58.32Z"
             },
             {
-              "Id": "A72DB4F6-3C54-461E-BEDC-8E8ACD85410E",
-              "ParentId": "3B6A5A90-909F-4AE1-A7B6-CBF99568BB57",
+              "Id": "049834E8-C547-4400-B219-219FAA69A1A7",
+              "ParentId": "16930CAE-C5CF-4B84-8412-01FF2A52CF6C",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:08.777Z",
-              "End": "2026-12-21T21:37:08.777Z"
+              "Start": "2026-12-22T07:27:58.32Z",
+              "End": "2026-12-22T07:27:58.32Z"
             }
           ]
         },
@@ -19843,8 +19843,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:09.32Z",
-        "rootActivityId": "a7e2a526-75db-445f-bc84-579555e32728",
+        "timestamp": "2026-12-22T07:27:59.068Z",
+        "rootActivityId": "101434ad-29fa-472d-9ca2-c1c93769d66e",
         "descriptor": {
           "Select": [
             {
@@ -20005,38 +20005,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "eb51391c-cc47-425a-b96b-29c2d2c188f8",
+              "Id": "91b32035-73b5-47f8-b0a0-d414b38f5bc5",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:09.3204744Z",
-              "End": "2026-12-21T21:37:09.3517266Z"
+              "Start": "2026-12-22T07:27:59.0688733Z",
+              "End": "2026-12-22T07:27:59.1001255Z"
             },
             {
-              "Id": "f73b3bca-383f-4860-9fd0-576dc855ab1d",
-              "ParentId": "eb51391c-cc47-425a-b96b-29c2d2c188f8",
+              "Id": "b1640daa-460a-4af7-ac4a-a5e963cc9edb",
+              "ParentId": "91b32035-73b5-47f8-b0a0-d414b38f5bc5",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:09.3204744Z",
-              "End": "2026-12-21T21:37:09.3517266Z",
+              "Start": "2026-12-22T07:27:59.0688733Z",
+              "End": "2026-12-22T07:27:59.1001255Z",
               "Metrics": {
                 "RowCount": 21
               }
             },
             {
-              "Id": "C4EE1B2C-37FF-4FA3-9F5A-C5D18B6F44A8",
-              "ParentId": "f73b3bca-383f-4860-9fd0-576dc855ab1d",
+              "Id": "98FDE288-00D1-46E0-9884-89552E539370",
+              "ParentId": "b1640daa-460a-4af7-ac4a-a5e963cc9edb",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:09.343Z",
-              "End": "2026-12-21T21:37:09.347Z"
+              "Start": "2026-12-22T07:27:59.093Z",
+              "End": "2026-12-22T07:27:59.097Z"
             },
             {
-              "Id": "86DE3772-DB55-4337-8148-7229246486B7",
-              "ParentId": "C4EE1B2C-37FF-4FA3-9F5A-C5D18B6F44A8",
+              "Id": "2E7A2139-E824-4F6E-AFB7-107C464FABFB",
+              "ParentId": "98FDE288-00D1-46E0-9884-89552E539370",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:09.347Z",
-              "End": "2026-12-21T21:37:09.347Z"
+              "Start": "2026-12-22T07:27:59.097Z",
+              "End": "2026-12-22T07:27:59.097Z"
             }
           ]
         },
@@ -20293,8 +20293,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:10.008Z",
-        "rootActivityId": "d7662705-6183-4dba-b78e-bb72af000e2b",
+        "timestamp": "2026-12-22T07:27:59.96Z",
+        "rootActivityId": "812f08ee-180e-462d-b303-2913d4343a45",
         "descriptor": {
           "Select": [
             {
@@ -20310,38 +20310,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "98abfa57-3085-4801-b999-dcf440642644",
+              "Id": "f4b1187f-424f-4ee7-a55a-ec27623b3929",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:10.0084904Z",
-              "End": "2026-12-21T21:37:10.0241202Z"
+              "Start": "2026-12-22T07:27:59.9600797Z",
+              "End": "2026-12-22T07:27:59.9913303Z"
             },
             {
-              "Id": "1349544f-5962-4927-b282-fc85f175cb68",
-              "ParentId": "98abfa57-3085-4801-b999-dcf440642644",
+              "Id": "514924fa-a1cd-4629-b510-fea5dbd31602",
+              "ParentId": "f4b1187f-424f-4ee7-a55a-ec27623b3929",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:10.0084904Z",
-              "End": "2026-12-21T21:37:10.0241202Z",
+              "Start": "2026-12-22T07:27:59.9600797Z",
+              "End": "2026-12-22T07:27:59.9913303Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "532D111E-97A9-4C98-8F59-52A29CB1F765",
-              "ParentId": "1349544f-5962-4927-b282-fc85f175cb68",
+              "Id": "53417C97-40D0-467E-AF28-337348775562",
+              "ParentId": "514924fa-a1cd-4629-b510-fea5dbd31602",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:10.027Z",
-              "End": "2026-12-21T21:37:10.03Z"
+              "Start": "2026-12-22T07:27:59.987Z",
+              "End": "2026-12-22T07:27:59.987Z"
             },
             {
-              "Id": "A583434C-0066-4117-87F9-274AC974E26C",
-              "ParentId": "532D111E-97A9-4C98-8F59-52A29CB1F765",
+              "Id": "7DF4E864-09B6-49EF-BBF5-A12277A57BF9",
+              "ParentId": "53417C97-40D0-467E-AF28-337348775562",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:10.03Z",
-              "End": "2026-12-21T21:37:10.03Z"
+              "Start": "2026-12-22T07:27:59.987Z",
+              "End": "2026-12-22T07:27:59.987Z"
             }
           ]
         },
@@ -20394,8 +20394,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:10.602Z",
-        "rootActivityId": "6d95939c-fbaf-457e-97cc-ff96acca3dcf",
+        "timestamp": "2026-12-22T07:28:00.741Z",
+        "rootActivityId": "864b198a-6ddf-40bc-9865-907af8c8417a",
         "descriptor": {
           "Select": [
             {
@@ -20411,38 +20411,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "afc7a347-3bce-449f-8021-a873f337f529",
+              "Id": "9c9809b7-d42d-4aab-96c8-852ee90ad9ce",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:10.6028358Z",
-              "End": "2026-12-21T21:37:10.6340811Z"
+              "Start": "2026-12-22T07:28:00.74151Z",
+              "End": "2026-12-22T07:28:00.7570801Z"
             },
             {
-              "Id": "3e9fe6da-7e35-4fe8-9016-81978963b7b6",
-              "ParentId": "afc7a347-3bce-449f-8021-a873f337f529",
+              "Id": "f634452f-eb31-485e-8d26-175781a8e420",
+              "ParentId": "9c9809b7-d42d-4aab-96c8-852ee90ad9ce",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:10.6028358Z",
-              "End": "2026-12-21T21:37:10.6340811Z",
+              "Start": "2026-12-22T07:28:00.74151Z",
+              "End": "2026-12-22T07:28:00.7570801Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "CA53B14A-A2E8-4719-9775-0B2502D632BC",
-              "ParentId": "3e9fe6da-7e35-4fe8-9016-81978963b7b6",
+              "Id": "42AF1C0E-1922-40EA-9344-0A1595FFA67F",
+              "ParentId": "f634452f-eb31-485e-8d26-175781a8e420",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:10.633Z",
-              "End": "2026-12-21T21:37:10.637Z"
+              "Start": "2026-12-22T07:28:00.767Z",
+              "End": "2026-12-22T07:28:00.767Z"
             },
             {
-              "Id": "F4FBFA16-B09A-48E0-B071-F554BEAFB678",
-              "ParentId": "CA53B14A-A2E8-4719-9775-0B2502D632BC",
+              "Id": "37C187DB-D2AE-4FFF-96E3-40D40AA67F76",
+              "ParentId": "42AF1C0E-1922-40EA-9344-0A1595FFA67F",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:10.637Z",
-              "End": "2026-12-21T21:37:10.637Z"
+              "Start": "2026-12-22T07:28:00.767Z",
+              "End": "2026-12-22T07:28:00.767Z"
             }
           ]
         },
@@ -20495,8 +20495,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:11.197Z",
-        "rootActivityId": "ca29620f-4e8a-42d3-94ad-b3ab6fa5a5c6",
+        "timestamp": "2026-12-22T07:28:01.43Z",
+        "rootActivityId": "d8945ffd-4e27-4f8f-a129-6fa1a43d8cc9",
         "descriptor": {
           "Select": [
             {
@@ -20512,38 +20512,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "b6d4724e-9040-42e6-8c4b-cc658b2ef103",
+              "Id": "0dbc48e8-d6a0-4159-a49f-ee423bed3dfe",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:11.1970956Z",
-              "End": "2026-12-21T21:37:11.2283475Z"
+              "Start": "2026-12-22T07:28:01.4304143Z",
+              "End": "2026-12-22T07:28:01.4460434Z"
             },
             {
-              "Id": "209b764c-07cb-4431-993a-551d4fc9d2ca",
-              "ParentId": "b6d4724e-9040-42e6-8c4b-cc658b2ef103",
+              "Id": "9d430cd1-9c5e-4107-bf98-3fcdca2865a6",
+              "ParentId": "0dbc48e8-d6a0-4159-a49f-ee423bed3dfe",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:11.1970956Z",
-              "End": "2026-12-21T21:37:11.2283475Z",
+              "Start": "2026-12-22T07:28:01.4304143Z",
+              "End": "2026-12-22T07:28:01.4460434Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "831CCA4A-A48E-4468-8F45-9975356BDB80",
-              "ParentId": "209b764c-07cb-4431-993a-551d4fc9d2ca",
+              "Id": "88371DE3-4FF3-44F1-86B9-1123F0FCA966",
+              "ParentId": "9d430cd1-9c5e-4107-bf98-3fcdca2865a6",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:11.223Z",
-              "End": "2026-12-21T21:37:11.223Z"
+              "Start": "2026-12-22T07:28:01.447Z",
+              "End": "2026-12-22T07:28:01.45Z"
             },
             {
-              "Id": "FDF0E508-8929-4F4D-B87B-C68B7C7C784B",
-              "ParentId": "831CCA4A-A48E-4468-8F45-9975356BDB80",
+              "Id": "FB8C3A38-5ACB-4299-B6F0-A7473798EF97",
+              "ParentId": "88371DE3-4FF3-44F1-86B9-1123F0FCA966",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:11.223Z",
-              "End": "2026-12-21T21:37:11.223Z"
+              "Start": "2026-12-22T07:28:01.45Z",
+              "End": "2026-12-22T07:28:01.45Z"
             }
           ]
         },
@@ -20596,8 +20596,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:11.775Z",
-        "rootActivityId": "45253ae8-f674-46f0-be27-cb85fed07a6f",
+        "timestamp": "2026-12-22T07:28:03.181Z",
+        "rootActivityId": "dc978f9b-1171-4dd9-953a-7c9d3702586b",
         "descriptor": {
           "Select": [
             {
@@ -20612,38 +20612,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "e802ed63-740b-4c4e-96cc-b188fe1977bf",
+              "Id": "d0b7a752-4fd3-44ce-b3f7-7b1c0509852e",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:11.7757506Z",
-              "End": "2026-12-21T21:37:11.8070055Z"
+              "Start": "2026-12-22T07:28:03.1815495Z",
+              "End": "2026-12-22T07:28:03.2128018Z"
             },
             {
-              "Id": "3c5f87d4-2031-4a5d-9c8d-253fe1a86b81",
-              "ParentId": "e802ed63-740b-4c4e-96cc-b188fe1977bf",
+              "Id": "e1628445-10cf-4539-b805-e6c881969d87",
+              "ParentId": "d0b7a752-4fd3-44ce-b3f7-7b1c0509852e",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:11.7757506Z",
-              "End": "2026-12-21T21:37:11.8070055Z",
+              "Start": "2026-12-22T07:28:03.1971748Z",
+              "End": "2026-12-22T07:28:03.2128018Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "1DBB3D58-FD80-49FC-BEA2-A4F8D24348AB",
-              "ParentId": "3c5f87d4-2031-4a5d-9c8d-253fe1a86b81",
+              "Id": "7F879677-2D2F-4117-BDFE-9D7815583583",
+              "ParentId": "e1628445-10cf-4539-b805-e6c881969d87",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:11.807Z",
-              "End": "2026-12-21T21:37:11.807Z"
+              "Start": "2026-12-22T07:28:03.217Z",
+              "End": "2026-12-22T07:28:03.217Z"
             },
             {
-              "Id": "37EDA7E3-5B8C-4AD8-9849-60ACE3374F6C",
-              "ParentId": "1DBB3D58-FD80-49FC-BEA2-A4F8D24348AB",
+              "Id": "EB6259B1-F847-4CA4-B3D9-7F6E456CA7C9",
+              "ParentId": "7F879677-2D2F-4117-BDFE-9D7815583583",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:11.807Z",
-              "End": "2026-12-21T21:37:11.807Z"
+              "Start": "2026-12-22T07:28:03.217Z",
+              "End": "2026-12-22T07:28:03.217Z"
             }
           ]
         },
@@ -20696,8 +20696,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:12.323Z",
-        "rootActivityId": "b2caed66-0b76-43fc-a8fa-ca7d26e27e1e",
+        "timestamp": "2026-12-22T07:28:03.932Z",
+        "rootActivityId": "ad8d1cdd-2f98-4102-902a-9894b4987da5",
         "descriptor": {
           "Select": [
             {
@@ -20713,38 +20713,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "c324163d-62b2-4af2-8192-95982e18ea27",
+              "Id": "b9c5f837-46dd-4012-8c01-dbb59ed0ad30",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:12.3238271Z",
-              "End": "2026-12-21T21:37:12.370708Z"
+              "Start": "2026-12-22T07:28:03.9320581Z",
+              "End": "2026-12-22T07:28:03.947683Z"
             },
             {
-              "Id": "775018cf-399b-43ec-9edf-c429104054f3",
-              "ParentId": "c324163d-62b2-4af2-8192-95982e18ea27",
+              "Id": "8319a3ca-a65c-44f5-8c43-e64d068b61cf",
+              "ParentId": "b9c5f837-46dd-4012-8c01-dbb59ed0ad30",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:12.3394621Z",
-              "End": "2026-12-21T21:37:12.370708Z",
+              "Start": "2026-12-22T07:28:03.9320581Z",
+              "End": "2026-12-22T07:28:03.947683Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "0BBC0741-742C-49BA-AE2F-8D6EF9847714",
-              "ParentId": "775018cf-399b-43ec-9edf-c429104054f3",
+              "Id": "2B2029C9-362A-4905-8E47-4637675CAF1D",
+              "ParentId": "8319a3ca-a65c-44f5-8c43-e64d068b61cf",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:12.377Z",
-              "End": "2026-12-21T21:37:12.38Z"
+              "Start": "2026-12-22T07:28:03.957Z",
+              "End": "2026-12-22T07:28:03.957Z"
             },
             {
-              "Id": "4E216EE8-F9FA-40DA-8DC7-D536AC1FD0C0",
-              "ParentId": "0BBC0741-742C-49BA-AE2F-8D6EF9847714",
+              "Id": "DC41CF39-84AC-49B2-AF4F-57D83EAE85EF",
+              "ParentId": "2B2029C9-362A-4905-8E47-4637675CAF1D",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:12.38Z",
-              "End": "2026-12-21T21:37:12.38Z"
+              "Start": "2026-12-22T07:28:03.957Z",
+              "End": "2026-12-22T07:28:03.957Z"
             }
           ]
         },
@@ -21591,8 +21591,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:12.965Z",
-        "rootActivityId": "c4251157-c585-4e21-ac3d-6cd980430f2d",
+        "timestamp": "2026-12-22T07:28:04.667Z",
+        "rootActivityId": "aa50cd90-1980-410e-949b-773406b42434",
         "descriptor": {
           "Select": [
             {
@@ -21753,38 +21753,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "02151751-5ba1-426b-97c8-b0b02e994023",
+              "Id": "f37b0d85-cc40-4ea9-bc11-1a58f8a52c00",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:12.9650151Z",
-              "End": "2026-12-21T21:37:12.9962699Z"
+              "Start": "2026-12-22T07:28:04.667806Z",
+              "End": "2026-12-22T07:28:04.69906Z"
             },
             {
-              "Id": "362e5724-962d-4c75-ac8c-b4c0b43f3b85",
-              "ParentId": "02151751-5ba1-426b-97c8-b0b02e994023",
+              "Id": "c6642d5e-9225-4b77-8e37-70ed2c1edc7c",
+              "ParentId": "f37b0d85-cc40-4ea9-bc11-1a58f8a52c00",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:12.9650151Z",
-              "End": "2026-12-21T21:37:12.9962699Z",
+              "Start": "2026-12-22T07:28:04.667806Z",
+              "End": "2026-12-22T07:28:04.69906Z",
               "Metrics": {
                 "RowCount": 99
               }
             },
             {
-              "Id": "D35E1863-EDE9-4B68-8857-35BD973BFA86",
-              "ParentId": "362e5724-962d-4c75-ac8c-b4c0b43f3b85",
+              "Id": "09516559-722A-48C3-A591-477B73154EA5",
+              "ParentId": "c6642d5e-9225-4b77-8e37-70ed2c1edc7c",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:12.99Z",
-              "End": "2026-12-21T21:37:12.997Z"
+              "Start": "2026-12-22T07:28:04.697Z",
+              "End": "2026-12-22T07:28:04.7Z"
             },
             {
-              "Id": "2547847C-4077-444B-BEAC-C1CAB18CC251",
-              "ParentId": "D35E1863-EDE9-4B68-8857-35BD973BFA86",
+              "Id": "706B110E-4FD5-48DF-B6B6-0574BA2290DF",
+              "ParentId": "09516559-722A-48C3-A591-477B73154EA5",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:12.997Z",
-              "End": "2026-12-21T21:37:12.997Z"
+              "Start": "2026-12-22T07:28:04.7Z",
+              "End": "2026-12-22T07:28:04.7Z"
             }
           ]
         },
@@ -22722,8 +22722,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:13.678Z",
-        "rootActivityId": "4a211742-be7c-47aa-b29f-ba73fcdeb053",
+        "timestamp": "2026-12-22T07:28:05.544Z",
+        "rootActivityId": "f8fae602-c32d-4320-a23d-5d6ffbfe17aa",
         "descriptor": {
           "Select": [
             {
@@ -22739,38 +22739,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "7e3c4535-bf5c-4bb9-b442-733b3fd766af",
+              "Id": "90dba8c1-86d8-4a1b-8157-be1cc2870737",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:13.6782454Z",
-              "End": "2026-12-21T21:37:13.6999268Z"
+              "Start": "2026-12-22T07:28:05.5443756Z",
+              "End": "2026-12-22T07:28:05.575628Z"
             },
             {
-              "Id": "532804ad-2244-4a09-8244-4fb202cff10e",
-              "ParentId": "7e3c4535-bf5c-4bb9-b442-733b3fd766af",
+              "Id": "2258c184-fc16-4c36-b825-38147807796a",
+              "ParentId": "90dba8c1-86d8-4a1b-8157-be1cc2870737",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:13.6782454Z",
-              "End": "2026-12-21T21:37:13.6999268Z",
+              "Start": "2026-12-22T07:28:05.5443756Z",
+              "End": "2026-12-22T07:28:05.575628Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "B47CBDF2-6D9C-4A14-B305-63D4552D74EF",
-              "ParentId": "532804ad-2244-4a09-8244-4fb202cff10e",
+              "Id": "16AAD511-5D27-4130-9E28-31B27CEA2E0D",
+              "ParentId": "2258c184-fc16-4c36-b825-38147807796a",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:13.697Z",
-              "End": "2026-12-21T21:37:13.7Z"
+              "Start": "2026-12-22T07:28:05.583Z",
+              "End": "2026-12-22T07:28:05.587Z"
             },
             {
-              "Id": "816E9AAA-0262-46F7-8340-36E180D9311D",
-              "ParentId": "B47CBDF2-6D9C-4A14-B305-63D4552D74EF",
+              "Id": "99054BC4-4392-41B4-893C-17C81AF3DF8E",
+              "ParentId": "16AAD511-5D27-4130-9E28-31B27CEA2E0D",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:13.7Z",
-              "End": "2026-12-21T21:37:13.7Z"
+              "Start": "2026-12-22T07:28:05.587Z",
+              "End": "2026-12-22T07:28:05.587Z"
             }
           ]
         },
@@ -22823,8 +22823,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:14.325Z",
-        "rootActivityId": "153ca4e7-c230-40a5-9527-d81b7545e477",
+        "timestamp": "2026-12-22T07:28:06.357Z",
+        "rootActivityId": "598cea77-f16c-4614-902e-580266955574",
         "descriptor": {
           "Select": [
             {
@@ -22840,38 +22840,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "b7102c8a-6665-497e-aae1-f1e7d22fc79f",
+              "Id": "f1772327-673c-44a3-ba12-69ee54f8f25c",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:14.3255067Z",
-              "End": "2026-12-21T21:37:14.3411347Z"
+              "Start": "2026-12-22T07:28:06.357952Z",
+              "End": "2026-12-22T07:28:06.3735769Z"
             },
             {
-              "Id": "4e610cb1-2169-4a72-8511-b075568b71b6",
-              "ParentId": "b7102c8a-6665-497e-aae1-f1e7d22fc79f",
+              "Id": "26a6f5a1-afab-47b2-95bc-e8ac8b29f6a4",
+              "ParentId": "f1772327-673c-44a3-ba12-69ee54f8f25c",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:14.3255067Z",
-              "End": "2026-12-21T21:37:14.3411347Z",
+              "Start": "2026-12-22T07:28:06.357952Z",
+              "End": "2026-12-22T07:28:06.3735769Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "4C8E7D64-A67C-40CC-B9D0-807CA4662DA9",
-              "ParentId": "4e610cb1-2169-4a72-8511-b075568b71b6",
+              "Id": "1668DD8E-C680-40A5-B68B-F2E076EABBDB",
+              "ParentId": "26a6f5a1-afab-47b2-95bc-e8ac8b29f6a4",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:14.343Z",
-              "End": "2026-12-21T21:37:14.347Z"
+              "Start": "2026-12-22T07:28:06.377Z",
+              "End": "2026-12-22T07:28:06.377Z"
             },
             {
-              "Id": "11C8CE3F-5A9F-46A5-B763-74951A12C899",
-              "ParentId": "4C8E7D64-A67C-40CC-B9D0-807CA4662DA9",
+              "Id": "B4FE90E3-61C7-4F51-99A8-FCAF6722D403",
+              "ParentId": "1668DD8E-C680-40A5-B68B-F2E076EABBDB",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:14.347Z",
-              "End": "2026-12-21T21:37:14.347Z"
+              "Start": "2026-12-22T07:28:06.377Z",
+              "End": "2026-12-22T07:28:06.377Z"
             }
           ]
         },
@@ -22924,8 +22924,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:14.919Z",
-        "rootActivityId": "859012f5-b74b-4d84-9434-a41a0196d023",
+        "timestamp": "2026-12-22T07:28:07.092Z",
+        "rootActivityId": "6f3739d7-c783-4c41-a812-333431fd899d",
         "descriptor": {
           "Select": [
             {
@@ -22941,38 +22941,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "5ad85e53-a979-42cf-8b31-364988a1a9c6",
+              "Id": "dcd6ad12-5bf8-4bbb-a1de-87415747f9c5",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:14.9199918Z",
-              "End": "2026-12-21T21:37:14.9356256Z"
+              "Start": "2026-12-22T07:28:07.0929673Z",
+              "End": "2026-12-22T07:28:07.1241415Z"
             },
             {
-              "Id": "1748d004-871f-42bc-b349-677b5ba4557f",
-              "ParentId": "5ad85e53-a979-42cf-8b31-364988a1a9c6",
+              "Id": "198bae66-385d-4283-9a82-de5fc4763ded",
+              "ParentId": "dcd6ad12-5bf8-4bbb-a1de-87415747f9c5",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:14.9199918Z",
-              "End": "2026-12-21T21:37:14.9356256Z",
+              "Start": "2026-12-22T07:28:07.0929673Z",
+              "End": "2026-12-22T07:28:07.1241415Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "FF5D0CAD-1C01-471A-8550-DC006BC8F9B4",
-              "ParentId": "1748d004-871f-42bc-b349-677b5ba4557f",
+              "Id": "8C36F435-FBBB-4B62-8BDC-A3941FC96FDC",
+              "ParentId": "198bae66-385d-4283-9a82-de5fc4763ded",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:14.94Z",
-              "End": "2026-12-21T21:37:14.943Z"
+              "Start": "2026-12-22T07:28:07.117Z",
+              "End": "2026-12-22T07:28:07.12Z"
             },
             {
-              "Id": "64C484C5-6110-4A73-9B2D-22A30CA8F60F",
-              "ParentId": "FF5D0CAD-1C01-471A-8550-DC006BC8F9B4",
+              "Id": "52B44FF7-2595-42BD-BFBE-5956AC72B054",
+              "ParentId": "8C36F435-FBBB-4B62-8BDC-A3941FC96FDC",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:14.943Z",
-              "End": "2026-12-21T21:37:14.943Z"
+              "Start": "2026-12-22T07:28:07.12Z",
+              "End": "2026-12-22T07:28:07.12Z"
             }
           ]
         },
@@ -23025,8 +23025,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:15.513Z",
-        "rootActivityId": "47edeb63-5137-4019-95ca-ae5c9ddd8fcb",
+        "timestamp": "2026-12-22T07:28:07.906Z",
+        "rootActivityId": "090579b8-0769-4685-9e38-cd1ec55e533d",
         "descriptor": {
           "Select": [
             {
@@ -23041,38 +23041,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "09a75e56-a286-4dd3-b69a-dce6a39c33ce",
+              "Id": "e9283ede-522e-475a-8cc3-522fb0c52ec7",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:15.5137652Z",
-              "End": "2026-12-21T21:37:15.5293909Z"
+              "Start": "2026-12-22T07:28:07.9064413Z",
+              "End": "2026-12-22T07:28:07.9220701Z"
             },
             {
-              "Id": "73f4dc65-0fb8-4c76-95e6-749789cd6da1",
-              "ParentId": "09a75e56-a286-4dd3-b69a-dce6a39c33ce",
+              "Id": "1a4740d6-69cf-4b70-a38d-6677e2fe54c5",
+              "ParentId": "e9283ede-522e-475a-8cc3-522fb0c52ec7",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:15.5137652Z",
-              "End": "2026-12-21T21:37:15.5293909Z",
+              "Start": "2026-12-22T07:28:07.9064413Z",
+              "End": "2026-12-22T07:28:07.9220701Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "6AD559AF-CADF-4D86-9282-C2D8F83E19BC",
-              "ParentId": "73f4dc65-0fb8-4c76-95e6-749789cd6da1",
+              "Id": "79552CAA-92E5-4820-A11A-5FC5910707F6",
+              "ParentId": "1a4740d6-69cf-4b70-a38d-6677e2fe54c5",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:15.533Z",
-              "End": "2026-12-21T21:37:15.537Z"
+              "Start": "2026-12-22T07:28:07.927Z",
+              "End": "2026-12-22T07:28:07.93Z"
             },
             {
-              "Id": "FC83BB59-6559-4B4F-B92E-1990F4B93DD2",
-              "ParentId": "6AD559AF-CADF-4D86-9282-C2D8F83E19BC",
+              "Id": "FA643CF6-A76D-4BB7-8BB7-F287F54C6009",
+              "ParentId": "79552CAA-92E5-4820-A11A-5FC5910707F6",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:15.537Z",
-              "End": "2026-12-21T21:37:15.537Z"
+              "Start": "2026-12-22T07:28:07.93Z",
+              "End": "2026-12-22T07:28:07.93Z"
             }
           ]
         },
@@ -23125,8 +23125,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:16.092Z",
-        "rootActivityId": "af088f42-51b3-4775-9187-345e3e07f9f4",
+        "timestamp": "2026-12-22T07:28:08.594Z",
+        "rootActivityId": "f4aa7aeb-be1b-4c96-b72c-8b7ae0701ff7",
         "descriptor": {
           "Select": [
             {
@@ -23142,38 +23142,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "32902134-fe0f-444f-ad12-b3fbb938b1cf",
+              "Id": "7b04c2f3-f92e-4dda-8a50-6992c9d84e2a",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:16.0924283Z",
-              "End": "2026-12-21T21:37:16.1236598Z"
+              "Start": "2026-12-22T07:28:08.5945242Z",
+              "End": "2026-12-22T07:28:08.6101335Z"
             },
             {
-              "Id": "ce4e34fd-b5f1-43f3-a608-8c0386e9c2ed",
-              "ParentId": "32902134-fe0f-444f-ad12-b3fbb938b1cf",
+              "Id": "6ed9584e-75b8-46ec-8bb1-8ae2b4443553",
+              "ParentId": "7b04c2f3-f92e-4dda-8a50-6992c9d84e2a",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:16.0924283Z",
-              "End": "2026-12-21T21:37:16.1236598Z",
+              "Start": "2026-12-22T07:28:08.5945242Z",
+              "End": "2026-12-22T07:28:08.6101335Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "3FEACDFB-931C-43BE-9F9B-DE0FCA402419",
-              "ParentId": "ce4e34fd-b5f1-43f3-a608-8c0386e9c2ed",
+              "Id": "6E8A32C1-E315-4826-B96E-8DB1C9A42C96",
+              "ParentId": "6ed9584e-75b8-46ec-8bb1-8ae2b4443553",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:16.12Z",
-              "End": "2026-12-21T21:37:16.123Z"
+              "Start": "2026-12-22T07:28:08.617Z",
+              "End": "2026-12-22T07:28:08.62Z"
             },
             {
-              "Id": "08BDD1FF-1553-477F-93ED-358838EBA0BB",
-              "ParentId": "3FEACDFB-931C-43BE-9F9B-DE0FCA402419",
+              "Id": "CB55E0B4-4B38-4616-A98C-7380158AE529",
+              "ParentId": "6E8A32C1-E315-4826-B96E-8DB1C9A42C96",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:16.123Z",
-              "End": "2026-12-21T21:37:16.123Z"
+              "Start": "2026-12-22T07:28:08.62Z",
+              "End": "2026-12-22T07:28:08.62Z"
             }
           ]
         },
@@ -24372,8 +24372,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:16.639Z",
-        "rootActivityId": "f65c11fb-ff20-4e42-bed7-cceed0f50a10",
+        "timestamp": "2026-12-22T07:28:09.377Z",
+        "rootActivityId": "d886cb86-3080-441a-bb02-6e208640897f",
         "descriptor": {
           "Select": [
             {
@@ -24534,38 +24534,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "fc559fc8-f01a-4079-9430-dbeece625e3b",
+              "Id": "650060e6-ec51-4580-ab71-7ecf676fd3f8",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:16.6394278Z",
-              "End": "2026-12-21T21:37:16.6807379Z"
+              "Start": "2026-12-22T07:28:09.3776358Z",
+              "End": "2026-12-22T07:28:09.4088877Z"
             },
             {
-              "Id": "98a20929-c73e-4a20-85b4-aa8842a16ca2",
-              "ParentId": "fc559fc8-f01a-4079-9430-dbeece625e3b",
+              "Id": "e51f8c1b-0d04-417e-91cc-9fed5d64c231",
+              "ParentId": "650060e6-ec51-4580-ab71-7ecf676fd3f8",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:16.6550417Z",
-              "End": "2026-12-21T21:37:16.6807379Z",
+              "Start": "2026-12-22T07:28:09.3776358Z",
+              "End": "2026-12-22T07:28:09.4088877Z",
               "Metrics": {
                 "RowCount": 143
               }
             },
             {
-              "Id": "BF6A187B-D66B-4B3D-8346-E8A6A9A9580A",
-              "ParentId": "98a20929-c73e-4a20-85b4-aa8842a16ca2",
+              "Id": "2BD19C57-4DDF-467D-B258-353529E686AE",
+              "ParentId": "e51f8c1b-0d04-417e-91cc-9fed5d64c231",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:16.673Z",
-              "End": "2026-12-21T21:37:16.677Z"
+              "Start": "2026-12-22T07:28:09.403Z",
+              "End": "2026-12-22T07:28:09.41Z"
             },
             {
-              "Id": "18BF66E3-45D9-4800-810C-918220FA80BA",
-              "ParentId": "BF6A187B-D66B-4B3D-8346-E8A6A9A9580A",
+              "Id": "51A9F2AD-0B3E-4B29-B12B-DFD9C2A56D1F",
+              "ParentId": "2BD19C57-4DDF-467D-B258-353529E686AE",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:16.677Z",
-              "End": "2026-12-21T21:37:16.677Z"
+              "Start": "2026-12-22T07:28:09.41Z",
+              "End": "2026-12-22T07:28:09.41Z"
             }
           ]
         },
@@ -25892,8 +25892,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:17.359Z",
-        "rootActivityId": "6b9ec748-75dd-4518-b34e-c04619ac7a79",
+        "timestamp": "2026-12-22T07:28:10.253Z",
+        "rootActivityId": "8c04161f-50b9-4425-a5aa-ae7bb4d49b2c",
         "descriptor": {
           "Select": [
             {
@@ -25909,38 +25909,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "996323c3-5d38-484b-90d9-1c8ddb363bf6",
+              "Id": "26704535-6118-4df5-a511-cf78f126ccc6",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:17.359718Z",
-              "End": "2026-12-21T21:37:17.3909481Z"
+              "Start": "2026-12-22T07:28:10.2531542Z",
+              "End": "2026-12-22T07:28:10.2848777Z"
             },
             {
-              "Id": "1d57d642-c947-491f-a3d0-0455711b7455",
-              "ParentId": "996323c3-5d38-484b-90d9-1c8ddb363bf6",
+              "Id": "64d8e2a9-441f-4ec3-a89c-59a40308eb18",
+              "ParentId": "26704535-6118-4df5-a511-cf78f126ccc6",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:17.3753272Z",
-              "End": "2026-12-21T21:37:17.3909481Z",
+              "Start": "2026-12-22T07:28:10.2688331Z",
+              "End": "2026-12-22T07:28:10.2848777Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "B95917A4-0A6D-49BE-A8F4-910257E98A6C",
-              "ParentId": "1d57d642-c947-491f-a3d0-0455711b7455",
+              "Id": "0C3EB796-20CC-4C88-945C-D6AAA6636EF3",
+              "ParentId": "64d8e2a9-441f-4ec3-a89c-59a40308eb18",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:17.39Z",
-              "End": "2026-12-21T21:37:17.393Z"
+              "Start": "2026-12-22T07:28:10.287Z",
+              "End": "2026-12-22T07:28:10.29Z"
             },
             {
-              "Id": "3341CCF4-78F4-41BA-8987-79FA7FAA08F4",
-              "ParentId": "B95917A4-0A6D-49BE-A8F4-910257E98A6C",
+              "Id": "9D857834-CB65-44A1-87C3-74418574C7E2",
+              "ParentId": "0C3EB796-20CC-4C88-945C-D6AAA6636EF3",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:17.393Z",
-              "End": "2026-12-21T21:37:17.393Z"
+              "Start": "2026-12-22T07:28:10.29Z",
+              "End": "2026-12-22T07:28:10.29Z"
             }
           ]
         },
@@ -25993,8 +25993,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:17.937Z",
-        "rootActivityId": "044e026a-9445-4559-a0e9-d20884d6499d",
+        "timestamp": "2026-12-22T07:28:11.098Z",
+        "rootActivityId": "da911455-9b16-427b-8e21-7b5f09e703ce",
         "descriptor": {
           "Select": [
             {
@@ -26010,38 +26010,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "b3df3941-2774-4990-b6db-9764c496736a",
+              "Id": "75728f69-de45-4f25-a89c-1a05a5540f91",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:17.9379702Z",
-              "End": "2026-12-21T21:37:17.9535807Z"
+              "Start": "2026-12-22T07:28:11.0984902Z",
+              "End": "2026-12-22T07:28:11.129656Z"
             },
             {
-              "Id": "09227840-8eb6-4c06-8234-22204ba47a21",
-              "ParentId": "b3df3941-2774-4990-b6db-9764c496736a",
+              "Id": "9fdf2449-49bf-44e5-93d5-6e1c30e49cf3",
+              "ParentId": "75728f69-de45-4f25-a89c-1a05a5540f91",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:17.9379702Z",
-              "End": "2026-12-21T21:37:17.9535807Z",
+              "Start": "2026-12-22T07:28:11.1140056Z",
+              "End": "2026-12-22T07:28:11.129656Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "262E03A0-0928-48ED-8231-AACE26F89420",
-              "ParentId": "09227840-8eb6-4c06-8234-22204ba47a21",
+              "Id": "24A49DCE-94F6-4A39-AE4B-7494504F9A39",
+              "ParentId": "9fdf2449-49bf-44e5-93d5-6e1c30e49cf3",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:17.96Z",
-              "End": "2026-12-21T21:37:17.96Z"
+              "Start": "2026-12-22T07:28:11.133Z",
+              "End": "2026-12-22T07:28:11.133Z"
             },
             {
-              "Id": "8B74BABF-4C14-4AEC-8E30-25E893DF6852",
-              "ParentId": "262E03A0-0928-48ED-8231-AACE26F89420",
+              "Id": "AD3E38C6-720E-41AA-B5F7-7068D3204753",
+              "ParentId": "24A49DCE-94F6-4A39-AE4B-7494504F9A39",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:17.96Z",
-              "End": "2026-12-21T21:37:17.96Z"
+              "Start": "2026-12-22T07:28:11.133Z",
+              "End": "2026-12-22T07:28:11.133Z"
             }
           ]
         },
@@ -26094,8 +26094,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:18.5Z",
-        "rootActivityId": "7b651d1c-1b6d-4e45-9401-171c31b122b1",
+        "timestamp": "2026-12-22T07:28:11.833Z",
+        "rootActivityId": "da9ae015-f172-4494-9fcd-ef0fd1e53e28",
         "descriptor": {
           "Select": [
             {
@@ -26111,38 +26111,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "24402d26-07e9-46f4-83bb-9f8a94e172b0",
+              "Id": "c2897a11-6caa-407e-bf8d-4bee132e434b",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:18.5006249Z",
-              "End": "2026-12-21T21:37:18.516238Z"
+              "Start": "2026-12-22T07:28:11.8337572Z",
+              "End": "2026-12-22T07:28:11.8493831Z"
             },
             {
-              "Id": "7afc6e3e-9206-41dd-9e26-d11186f62854",
-              "ParentId": "24402d26-07e9-46f4-83bb-9f8a94e172b0",
+              "Id": "bac2e932-181f-43a1-954d-667bdb689d6c",
+              "ParentId": "c2897a11-6caa-407e-bf8d-4bee132e434b",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:18.5006249Z",
-              "End": "2026-12-21T21:37:18.516238Z",
+              "Start": "2026-12-22T07:28:11.8337572Z",
+              "End": "2026-12-22T07:28:11.8493831Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "0AD62FB1-C935-4E1E-A083-BF1511177E6B",
-              "ParentId": "7afc6e3e-9206-41dd-9e26-d11186f62854",
+              "Id": "19DDC26E-6798-4897-98D9-9D8E7AE2568F",
+              "ParentId": "bac2e932-181f-43a1-954d-667bdb689d6c",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:18.52Z",
-              "End": "2026-12-21T21:37:18.523Z"
+              "Start": "2026-12-22T07:28:11.853Z",
+              "End": "2026-12-22T07:28:11.857Z"
             },
             {
-              "Id": "92256244-0B8A-4422-86DA-624DFB805A23",
-              "ParentId": "0AD62FB1-C935-4E1E-A083-BF1511177E6B",
+              "Id": "7B7BD1D3-80E3-4543-96F4-E88182EC9D75",
+              "ParentId": "19DDC26E-6798-4897-98D9-9D8E7AE2568F",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:18.523Z",
-              "End": "2026-12-21T21:37:18.523Z"
+              "Start": "2026-12-22T07:28:11.857Z",
+              "End": "2026-12-22T07:28:11.857Z"
             }
           ]
         },
@@ -26195,8 +26195,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:19.094Z",
-        "rootActivityId": "7d466b85-8bcc-4214-9b2c-ee82785bab03",
+        "timestamp": "2026-12-22T07:28:12.521Z",
+        "rootActivityId": "8c589ad2-2443-43ce-b59c-8d01099d72d6",
         "descriptor": {
           "Select": [
             {
@@ -26211,38 +26211,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "0064ab5d-4eb8-4c9d-a23a-412274bfe99a",
+              "Id": "befc571d-0106-4e2f-ba78-49e4aed8db58",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:19.0944807Z",
-              "End": "2026-12-21T21:37:19.1101072Z"
+              "Start": "2026-12-22T07:28:12.5213335Z",
+              "End": "2026-12-22T07:28:12.5525852Z"
             },
             {
-              "Id": "ebed9f04-e00d-4185-8a5e-692fd7350926",
-              "ParentId": "0064ab5d-4eb8-4c9d-a23a-412274bfe99a",
+              "Id": "4df4a4cf-1066-46ed-b5e3-27d21e86326d",
+              "ParentId": "befc571d-0106-4e2f-ba78-49e4aed8db58",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:19.0944807Z",
-              "End": "2026-12-21T21:37:19.1101072Z",
+              "Start": "2026-12-22T07:28:12.5213335Z",
+              "End": "2026-12-22T07:28:12.5525852Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "F041D282-DC63-4DFE-A9EB-18A2CB931554",
-              "ParentId": "ebed9f04-e00d-4185-8a5e-692fd7350926",
+              "Id": "FBA089F5-438A-4C7B-9D19-C11FDF2B1806",
+              "ParentId": "4df4a4cf-1066-46ed-b5e3-27d21e86326d",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:19.113Z",
-              "End": "2026-12-21T21:37:19.117Z"
+              "Start": "2026-12-22T07:28:12.55Z",
+              "End": "2026-12-22T07:28:12.553Z"
             },
             {
-              "Id": "C72A43A0-C8E9-4609-BC51-8D52E8F7114F",
-              "ParentId": "F041D282-DC63-4DFE-A9EB-18A2CB931554",
+              "Id": "CEA72F0C-5A9E-499F-A3F7-BA4C0317B60F",
+              "ParentId": "FBA089F5-438A-4C7B-9D19-C11FDF2B1806",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:19.117Z",
-              "End": "2026-12-21T21:37:19.117Z"
+              "Start": "2026-12-22T07:28:12.55Z",
+              "End": "2026-12-22T07:28:12.553Z"
             }
           ]
         },
@@ -26295,8 +26295,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:19.72Z",
-        "rootActivityId": "488cad21-bfee-440d-a814-4cfc63bdc983",
+        "timestamp": "2026-12-22T07:28:13.24Z",
+        "rootActivityId": "7ef550a7-93db-4adc-ba70-fe6b51c9ce66",
         "descriptor": {
           "Select": [
             {
@@ -26312,38 +26312,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "deee6f83-f349-4c96-8575-867636c19e05",
+              "Id": "91d8c1b1-add1-4066-944c-bd60966f9079",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:19.7200845Z",
-              "End": "2026-12-21T21:37:19.7357084Z"
+              "Start": "2026-12-22T07:28:13.2406395Z",
+              "End": "2026-12-22T07:28:13.2720234Z"
             },
             {
-              "Id": "e0f05ed6-3d54-4e3b-a4d4-4f4e8c6f6108",
-              "ParentId": "deee6f83-f349-4c96-8575-867636c19e05",
+              "Id": "c706779a-fff1-46b6-ba24-941e20d110cb",
+              "ParentId": "91d8c1b1-add1-4066-944c-bd60966f9079",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:19.7200845Z",
-              "End": "2026-12-21T21:37:19.7357084Z",
+              "Start": "2026-12-22T07:28:13.2406395Z",
+              "End": "2026-12-22T07:28:13.2720234Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "70B48B62-5F8F-443D-B0FA-1043A14C9BC3",
-              "ParentId": "e0f05ed6-3d54-4e3b-a4d4-4f4e8c6f6108",
+              "Id": "6006C8F8-E216-4CF8-A444-6D0E118DBF05",
+              "ParentId": "c706779a-fff1-46b6-ba24-941e20d110cb",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:19.74Z",
-              "End": "2026-12-21T21:37:19.743Z"
+              "Start": "2026-12-22T07:28:13.27Z",
+              "End": "2026-12-22T07:28:13.27Z"
             },
             {
-              "Id": "F0E082AE-C823-45F2-BD81-A31B187891CA",
-              "ParentId": "70B48B62-5F8F-443D-B0FA-1043A14C9BC3",
+              "Id": "A12CDF1B-152A-4BCB-A94E-B15D75EE6B6D",
+              "ParentId": "6006C8F8-E216-4CF8-A444-6D0E118DBF05",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:19.743Z",
-              "End": "2026-12-21T21:37:19.743Z"
+              "Start": "2026-12-22T07:28:13.27Z",
+              "End": "2026-12-22T07:28:13.27Z"
             }
           ]
         },
@@ -26396,8 +26396,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:20.282Z",
-        "rootActivityId": "75be73bd-78d0-4dd9-9f7a-7035c6cabca6",
+        "timestamp": "2026-12-22T07:28:13.975Z",
+        "rootActivityId": "06115672-e09d-4a98-9f04-1c5d5b76813f",
         "descriptor": {
           "Select": [
             {
@@ -26413,38 +26413,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "dc2cad2f-fc57-406e-ace4-311e3be59830",
+              "Id": "66f02d67-2d32-41c8-bc6e-e5053a8641e7",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:20.2826202Z",
-              "End": "2026-12-21T21:37:20.3139056Z"
+              "Start": "2026-12-22T07:28:13.9755956Z",
+              "End": "2026-12-22T07:28:14.0068536Z"
             },
             {
-              "Id": "b61e1aba-3a93-4f81-a5ad-e323f29a274a",
-              "ParentId": "dc2cad2f-fc57-406e-ace4-311e3be59830",
+              "Id": "3c2dc932-2e6f-4246-9e74-8677f19d9bbd",
+              "ParentId": "66f02d67-2d32-41c8-bc6e-e5053a8641e7",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:20.2988687Z",
-              "End": "2026-12-21T21:37:20.3139056Z",
+              "Start": "2026-12-22T07:28:13.9755956Z",
+              "End": "2026-12-22T07:28:14.0068536Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "39ABABB9-2962-4D9D-B529-0839C411FE6E",
-              "ParentId": "b61e1aba-3a93-4f81-a5ad-e323f29a274a",
+              "Id": "DD9598C4-5AAB-4C9D-9C55-D1CC0E6C3FF9",
+              "ParentId": "3c2dc932-2e6f-4246-9e74-8677f19d9bbd",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:20.313Z",
-              "End": "2026-12-21T21:37:20.317Z"
+              "Start": "2026-12-22T07:28:14.007Z",
+              "End": "2026-12-22T07:28:14.007Z"
             },
             {
-              "Id": "5B0C82E1-A9DB-40B5-BD0C-71F57846E368",
-              "ParentId": "39ABABB9-2962-4D9D-B529-0839C411FE6E",
+              "Id": "7069D8AB-1F92-445C-8B6C-2D94D227B8D8",
+              "ParentId": "DD9598C4-5AAB-4C9D-9C55-D1CC0E6C3FF9",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:20.317Z",
-              "End": "2026-12-21T21:37:20.317Z"
+              "Start": "2026-12-22T07:28:14.007Z",
+              "End": "2026-12-22T07:28:14.007Z"
             }
           ]
         },
@@ -26801,8 +26801,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:20.939Z",
-        "rootActivityId": "a6d001b0-b063-4e83-aa56-ff4284b4b07c",
+        "timestamp": "2026-12-22T07:28:14.741Z",
+        "rootActivityId": "8a26e06d-b1a0-43f5-b0d2-f536db4b80db",
         "descriptor": {
           "Select": [
             {
@@ -26883,38 +26883,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "89fdcbf8-c14b-4fb3-b91e-1eb6b5e20c29",
+              "Id": "a9f90e32-05be-4f1c-a7e7-b4a9e52bb410",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:20.9390808Z",
-              "End": "2026-12-21T21:37:20.9703166Z"
+              "Start": "2026-12-22T07:28:14.7418889Z",
+              "End": "2026-12-22T07:28:14.7732048Z"
             },
             {
-              "Id": "31e40c71-0cff-42f0-b4f3-0ae2b3735660",
-              "ParentId": "89fdcbf8-c14b-4fb3-b91e-1eb6b5e20c29",
+              "Id": "bc74d7f0-41db-4289-a1f5-956baf6786b8",
+              "ParentId": "a9f90e32-05be-4f1c-a7e7-b4a9e52bb410",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:20.9546899Z",
-              "End": "2026-12-21T21:37:20.9703166Z",
+              "Start": "2026-12-22T07:28:14.7418889Z",
+              "End": "2026-12-22T07:28:14.7732048Z",
               "Metrics": {
                 "RowCount": 61
               }
             },
             {
-              "Id": "FF739463-C661-41ED-9E96-1B9E7E7D40B4",
-              "ParentId": "31e40c71-0cff-42f0-b4f3-0ae2b3735660",
+              "Id": "7F3E82DB-F8A7-4872-9FBB-20E04F6BCDE4",
+              "ParentId": "bc74d7f0-41db-4289-a1f5-956baf6786b8",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:20.97Z",
-              "End": "2026-12-21T21:37:20.973Z"
+              "Start": "2026-12-22T07:28:14.77Z",
+              "End": "2026-12-22T07:28:14.773Z"
             },
             {
-              "Id": "A6F8292F-A5C4-4788-9A42-E6CAF480B110",
-              "ParentId": "FF739463-C661-41ED-9E96-1B9E7E7D40B4",
+              "Id": "1F8D8781-DBBA-49ED-AAE8-2C411965D99A",
+              "ParentId": "7F3E82DB-F8A7-4872-9FBB-20E04F6BCDE4",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:20.973Z",
-              "End": "2026-12-21T21:37:20.973Z"
+              "Start": "2026-12-22T07:28:14.773Z",
+              "End": "2026-12-22T07:28:14.773Z"
             }
           ]
         },
@@ -27390,8 +27390,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:21.611Z",
-        "rootActivityId": "88ab05af-0966-45e1-8a31-f3fbf0874b40",
+        "timestamp": "2026-12-22T07:28:15.635Z",
+        "rootActivityId": "60733944-dfb2-41e1-8e4a-77c109f456e3",
         "descriptor": {
           "Select": [
             {
@@ -27407,38 +27407,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "ff0a9b86-990f-44e8-8c70-37907b7f514f",
+              "Id": "5dbc1a60-732b-4b31-8cd6-dcd7d2bff603",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:21.6114392Z",
-              "End": "2026-12-21T21:37:21.6426897Z"
+              "Start": "2026-12-22T07:28:15.6350857Z",
+              "End": "2026-12-22T07:28:15.6506865Z"
             },
             {
-              "Id": "77e8cf91-4570-45f7-89bf-50eef90d3b2c",
-              "ParentId": "ff0a9b86-990f-44e8-8c70-37907b7f514f",
+              "Id": "b948eb4d-fea4-41de-8de0-2a3d0a9d2724",
+              "ParentId": "5dbc1a60-732b-4b31-8cd6-dcd7d2bff603",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:21.6114392Z",
-              "End": "2026-12-21T21:37:21.6426897Z",
+              "Start": "2026-12-22T07:28:15.6350857Z",
+              "End": "2026-12-22T07:28:15.6506865Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "06D677B5-A76B-4E6D-995A-4E4728D07730",
-              "ParentId": "77e8cf91-4570-45f7-89bf-50eef90d3b2c",
+              "Id": "5A9DCA36-3AE5-4F02-9B66-E127385420B4",
+              "ParentId": "b948eb4d-fea4-41de-8de0-2a3d0a9d2724",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:21.647Z",
-              "End": "2026-12-21T21:37:21.647Z"
+              "Start": "2026-12-22T07:28:15.653Z",
+              "End": "2026-12-22T07:28:15.653Z"
             },
             {
-              "Id": "1E6C776D-BEB9-4BCC-8CCF-23392E20241E",
-              "ParentId": "06D677B5-A76B-4E6D-995A-4E4728D07730",
+              "Id": "1AEC4783-47D7-430B-9E72-5D6672089130",
+              "ParentId": "5A9DCA36-3AE5-4F02-9B66-E127385420B4",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:21.647Z",
-              "End": "2026-12-21T21:37:21.647Z"
+              "Start": "2026-12-22T07:28:15.653Z",
+              "End": "2026-12-22T07:28:15.653Z"
             }
           ]
         },
@@ -27491,8 +27491,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:22.159Z",
-        "rootActivityId": "9984bf83-dffa-4719-96ce-22c409361880",
+        "timestamp": "2026-12-22T07:28:16.339Z",
+        "rootActivityId": "c17e1894-9aee-44a6-b7ac-25f3f867b197",
         "descriptor": {
           "Select": [
             {
@@ -27508,38 +27508,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "21b702fd-eff5-4495-a1f6-8cb4f76564d7",
+              "Id": "d4cadf99-0858-4e47-9a3d-0ab03c6549ca",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:22.1594141Z",
-              "End": "2026-12-21T21:37:22.1750663Z"
+              "Start": "2026-12-22T07:28:16.3392167Z",
+              "End": "2026-12-22T07:28:16.3548438Z"
             },
             {
-              "Id": "52142638-d3f9-4430-a049-9a3a2ad1470d",
-              "ParentId": "21b702fd-eff5-4495-a1f6-8cb4f76564d7",
+              "Id": "0948f33b-d86d-49a5-8f93-e8b80b61a3dd",
+              "ParentId": "d4cadf99-0858-4e47-9a3d-0ab03c6549ca",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:22.1594141Z",
-              "End": "2026-12-21T21:37:22.1750663Z",
+              "Start": "2026-12-22T07:28:16.3392167Z",
+              "End": "2026-12-22T07:28:16.3548438Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "20725CDE-DB3C-408B-99BA-E7EC83D5E702",
-              "ParentId": "52142638-d3f9-4430-a049-9a3a2ad1470d",
+              "Id": "33061562-FD30-4479-B1A2-A172957604F0",
+              "ParentId": "0948f33b-d86d-49a5-8f93-e8b80b61a3dd",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:22.18Z",
-              "End": "2026-12-21T21:37:22.183Z"
+              "Start": "2026-12-22T07:28:16.36Z",
+              "End": "2026-12-22T07:28:16.363Z"
             },
             {
-              "Id": "86BC7690-8EC4-4BE5-A8B7-344033A72C79",
-              "ParentId": "20725CDE-DB3C-408B-99BA-E7EC83D5E702",
+              "Id": "A96A2898-E103-4E1F-8A41-AF6C0017FD5B",
+              "ParentId": "33061562-FD30-4479-B1A2-A172957604F0",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:22.183Z",
-              "End": "2026-12-21T21:37:22.183Z"
+              "Start": "2026-12-22T07:28:16.363Z",
+              "End": "2026-12-22T07:28:16.363Z"
             }
           ]
         },
@@ -27592,8 +27592,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:22.738Z",
-        "rootActivityId": "26384570-ac4a-4f69-b6b8-dc2c64c40ebe",
+        "timestamp": "2026-12-22T07:28:17.058Z",
+        "rootActivityId": "e752d1eb-a78f-40e8-b8d3-137ece28598f",
         "descriptor": {
           "Select": [
             {
@@ -27609,38 +27609,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "d315e582-3153-4fe0-8874-0f199e964ecd",
+              "Id": "dfe16b87-9cf1-4eba-af02-bb953f0a7cc9",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:22.7382715Z",
-              "End": "2026-12-21T21:37:22.7538983Z"
+              "Start": "2026-12-22T07:28:17.058012Z",
+              "End": "2026-12-22T07:28:17.0736165Z"
             },
             {
-              "Id": "38886785-1af3-4172-be4d-35ca2b5a57b1",
-              "ParentId": "d315e582-3153-4fe0-8874-0f199e964ecd",
+              "Id": "2846bd79-fa7e-4db7-911b-30cd71c02371",
+              "ParentId": "dfe16b87-9cf1-4eba-af02-bb953f0a7cc9",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:22.7382715Z",
-              "End": "2026-12-21T21:37:22.7538983Z",
+              "Start": "2026-12-22T07:28:17.058012Z",
+              "End": "2026-12-22T07:28:17.0736165Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "8A438AFF-8F18-4FEF-92A5-7CDF3F5B2076",
-              "ParentId": "38886785-1af3-4172-be4d-35ca2b5a57b1",
+              "Id": "1FC6002A-D172-4D4D-BCCC-FE59CE8A2681",
+              "ParentId": "2846bd79-fa7e-4db7-911b-30cd71c02371",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:22.753Z",
-              "End": "2026-12-21T21:37:22.757Z"
+              "Start": "2026-12-22T07:28:17.077Z",
+              "End": "2026-12-22T07:28:17.08Z"
             },
             {
-              "Id": "5258B574-35D4-41A6-982F-34EA784E7B7C",
-              "ParentId": "8A438AFF-8F18-4FEF-92A5-7CDF3F5B2076",
+              "Id": "F7586580-93AA-4591-80B1-31E3384C2FA5",
+              "ParentId": "1FC6002A-D172-4D4D-BCCC-FE59CE8A2681",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:22.757Z",
-              "End": "2026-12-21T21:37:22.757Z"
+              "Start": "2026-12-22T07:28:17.08Z",
+              "End": "2026-12-22T07:28:17.08Z"
             }
           ]
         },
@@ -27693,8 +27693,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:23.285Z",
-        "rootActivityId": "d2267277-55b5-4fe2-a847-d5667769964a",
+        "timestamp": "2026-12-22T07:28:17.761Z",
+        "rootActivityId": "10805a5e-4eb8-4cae-aad7-44d8ff5615a7",
         "descriptor": {
           "Select": [
             {
@@ -27709,38 +27709,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "55214d5e-0f7b-42d4-aa51-b45041d9aba1",
+              "Id": "5a8d09ec-ab6b-473a-a675-25351279cc99",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:23.2851784Z",
-              "End": "2026-12-21T21:37:23.3007994Z"
+              "Start": "2026-12-22T07:28:17.7617002Z",
+              "End": "2026-12-22T07:28:17.7874382Z"
             },
             {
-              "Id": "b562ea98-2972-44f6-870b-3e6ac70de54f",
-              "ParentId": "55214d5e-0f7b-42d4-aa51-b45041d9aba1",
+              "Id": "5bf98ce7-b75a-470e-a479-19cdde31630c",
+              "ParentId": "5a8d09ec-ab6b-473a-a675-25351279cc99",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:23.2851784Z",
-              "End": "2026-12-21T21:37:23.3007994Z",
+              "Start": "2026-12-22T07:28:17.7617002Z",
+              "End": "2026-12-22T07:28:17.7874382Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "3F977850-6D3E-4E83-9F4B-3FD95C01CEB4",
-              "ParentId": "b562ea98-2972-44f6-870b-3e6ac70de54f",
+              "Id": "78FF6A18-28EB-45CA-B7BF-9FCF9819EF1D",
+              "ParentId": "5bf98ce7-b75a-470e-a479-19cdde31630c",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:23.307Z",
-              "End": "2026-12-21T21:37:23.31Z"
+              "Start": "2026-12-22T07:28:17.787Z",
+              "End": "2026-12-22T07:28:17.79Z"
             },
             {
-              "Id": "A933FDF7-79D4-48E2-B881-44410757C9DA",
-              "ParentId": "3F977850-6D3E-4E83-9F4B-3FD95C01CEB4",
+              "Id": "2352FA4F-25E2-4540-AE8E-CCD2E0D7D5A9",
+              "ParentId": "78FF6A18-28EB-45CA-B7BF-9FCF9819EF1D",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:23.31Z",
-              "End": "2026-12-21T21:37:23.31Z"
+              "Start": "2026-12-22T07:28:17.79Z",
+              "End": "2026-12-22T07:28:17.79Z"
             }
           ]
         },
@@ -28507,8 +28507,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:23.957Z",
-        "rootActivityId": "cce61e0c-3b73-42f0-afe8-f93f9cb4a780",
+        "timestamp": "2026-12-22T07:28:18.512Z",
+        "rootActivityId": "f0e7afff-e1e0-4fae-a757-4d21e26ec340",
         "descriptor": {
           "Select": [
             {
@@ -28669,38 +28669,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "ba1f2cae-071c-4f9f-859a-31e4accc355f",
+              "Id": "24baad5d-2824-4e12-8a83-469382b7a96c",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:23.9572808Z",
-              "End": "2026-12-21T21:37:23.9885197Z"
+              "Start": "2026-12-22T07:28:18.5123959Z",
+              "End": "2026-12-22T07:28:18.5436492Z"
             },
             {
-              "Id": "2e4d8007-a46a-4ac9-a4aa-f3dc8b283344",
-              "ParentId": "ba1f2cae-071c-4f9f-859a-31e4accc355f",
+              "Id": "6f4568b6-1efb-446b-8895-dc942fbdc74c",
+              "ParentId": "24baad5d-2824-4e12-8a83-469382b7a96c",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:23.9572808Z",
-              "End": "2026-12-21T21:37:23.9885197Z",
+              "Start": "2026-12-22T07:28:18.5123959Z",
+              "End": "2026-12-22T07:28:18.5436492Z",
               "Metrics": {
                 "RowCount": 89
               }
             },
             {
-              "Id": "DFFDF15C-4D0D-4795-8D63-FDE10D252C0B",
-              "ParentId": "2e4d8007-a46a-4ac9-a4aa-f3dc8b283344",
+              "Id": "20984292-1BA5-4B7B-8BB8-6DAC5C1C7E76",
+              "ParentId": "6f4568b6-1efb-446b-8895-dc942fbdc74c",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:23.983Z",
-              "End": "2026-12-21T21:37:23.99Z"
+              "Start": "2026-12-22T07:28:18.543Z",
+              "End": "2026-12-22T07:28:18.547Z"
             },
             {
-              "Id": "1BF5C455-75DB-4E0F-8C19-A57CBC77F21A",
-              "ParentId": "DFFDF15C-4D0D-4795-8D63-FDE10D252C0B",
+              "Id": "430982C9-B646-4DE9-9C73-C63B533E5181",
+              "ParentId": "20984292-1BA5-4B7B-8BB8-6DAC5C1C7E76",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:23.99Z",
-              "End": "2026-12-21T21:37:23.99Z"
+              "Start": "2026-12-22T07:28:18.547Z",
+              "End": "2026-12-22T07:28:18.547Z"
             }
           ]
         },
@@ -29514,8 +29514,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:24.692Z",
-        "rootActivityId": "f5d92516-b842-4689-a5c1-6dd9589288a6",
+        "timestamp": "2026-12-22T07:28:19.373Z",
+        "rootActivityId": "34789674-414f-46ff-b082-4a7697b9b1c9",
         "descriptor": {
           "Select": [
             {
@@ -29531,38 +29531,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "d5898587-bb94-43d5-9d97-7609f90ffa2d",
+              "Id": "a46892ae-ac3f-4771-8b9a-8d6fe5f36812",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:24.6924293Z",
-              "End": "2026-12-21T21:37:24.723666Z"
+              "Start": "2026-12-22T07:28:19.3737311Z",
+              "End": "2026-12-22T07:28:19.4049827Z"
             },
             {
-              "Id": "d61eae82-6748-4e7d-92e9-ad283ee99b1b",
-              "ParentId": "d5898587-bb94-43d5-9d97-7609f90ffa2d",
+              "Id": "1451cb30-603e-470b-87bf-4f1ee6b7ed07",
+              "ParentId": "a46892ae-ac3f-4771-8b9a-8d6fe5f36812",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:24.6924293Z",
-              "End": "2026-12-21T21:37:24.723666Z",
+              "Start": "2026-12-22T07:28:19.3893565Z",
+              "End": "2026-12-22T07:28:19.4049827Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "1C71BE87-09E6-40D4-9653-C71110920E15",
-              "ParentId": "d61eae82-6748-4e7d-92e9-ad283ee99b1b",
+              "Id": "84062DB3-4DB6-412F-85C2-2B86F5327810",
+              "ParentId": "1451cb30-603e-470b-87bf-4f1ee6b7ed07",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:24.72Z",
-              "End": "2026-12-21T21:37:24.72Z"
+              "Start": "2026-12-22T07:28:19.407Z",
+              "End": "2026-12-22T07:28:19.41Z"
             },
             {
-              "Id": "F33AD3C6-16AC-4A52-BE39-A429896D49B9",
-              "ParentId": "1C71BE87-09E6-40D4-9653-C71110920E15",
+              "Id": "FB466DF2-5DA1-4168-A14E-7DC75F651B45",
+              "ParentId": "84062DB3-4DB6-412F-85C2-2B86F5327810",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:24.72Z",
-              "End": "2026-12-21T21:37:24.72Z"
+              "Start": "2026-12-22T07:28:19.41Z",
+              "End": "2026-12-22T07:28:19.41Z"
             }
           ]
         },
@@ -29615,8 +29615,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:25.286Z",
-        "rootActivityId": "ad3e3f65-a0c8-485a-b274-2e42868289f3",
+        "timestamp": "2026-12-22T07:28:20.123Z",
+        "rootActivityId": "27a21a9d-0fee-4296-a5ba-ff6068216d43",
         "descriptor": {
           "Select": [
             {
@@ -29632,38 +29632,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "cca05aa7-194d-42e5-9ff8-211e2d97af7c",
+              "Id": "c78d7caf-87fd-4b5c-8d48-490c96d43a93",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:25.286188Z",
-              "End": "2026-12-21T21:37:25.3174403Z"
+              "Start": "2026-12-22T07:28:20.1238345Z",
+              "End": "2026-12-22T07:28:20.1394607Z"
             },
             {
-              "Id": "f44d4c22-a161-4ff8-bd48-9ba636534df9",
-              "ParentId": "cca05aa7-194d-42e5-9ff8-211e2d97af7c",
+              "Id": "45302039-8068-4772-b3c0-ad0195e7a7fb",
+              "ParentId": "c78d7caf-87fd-4b5c-8d48-490c96d43a93",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:25.286188Z",
-              "End": "2026-12-21T21:37:25.3174403Z",
+              "Start": "2026-12-22T07:28:20.1238345Z",
+              "End": "2026-12-22T07:28:20.1394607Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "D946C083-8069-49D8-948B-F951324F5B81",
-              "ParentId": "f44d4c22-a161-4ff8-bd48-9ba636534df9",
+              "Id": "33B9ABEB-C5B9-4039-9765-5AD7313137C7",
+              "ParentId": "45302039-8068-4772-b3c0-ad0195e7a7fb",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:25.313Z",
-              "End": "2026-12-21T21:37:25.317Z"
+              "Start": "2026-12-22T07:28:20.15Z",
+              "End": "2026-12-22T07:28:20.15Z"
             },
             {
-              "Id": "673FA830-084F-44DA-8023-8C6480803C04",
-              "ParentId": "D946C083-8069-49D8-948B-F951324F5B81",
+              "Id": "C32BA642-E703-44A9-8974-897B2E60DDAC",
+              "ParentId": "33B9ABEB-C5B9-4039-9765-5AD7313137C7",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:25.317Z",
-              "End": "2026-12-21T21:37:25.317Z"
+              "Start": "2026-12-22T07:28:20.15Z",
+              "End": "2026-12-22T07:28:20.15Z"
             }
           ]
         },
@@ -29716,8 +29716,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:25.927Z",
-        "rootActivityId": "9461d417-5e15-4794-b5b9-6576dc89b105",
+        "timestamp": "2026-12-22T07:28:20.858Z",
+        "rootActivityId": "bac8787b-07bb-4e28-bb94-9a076b459e5f",
         "descriptor": {
           "Select": [
             {
@@ -29733,38 +29733,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "9f6d76dd-1975-446f-85b2-02cb49556172",
+              "Id": "00a03d04-55d0-4f2a-8f95-42a18297b46c",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:25.9273646Z",
-              "End": "2026-12-21T21:37:25.9742419Z"
+              "Start": "2026-12-22T07:28:20.858948Z",
+              "End": "2026-12-22T07:28:20.8901988Z"
             },
             {
-              "Id": "2a300ace-7399-4b6a-9348-8d48d3460192",
-              "ParentId": "9f6d76dd-1975-446f-85b2-02cb49556172",
+              "Id": "1736621c-2f4d-4be9-959b-49c2044c08e3",
+              "ParentId": "00a03d04-55d0-4f2a-8f95-42a18297b46c",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:25.9273646Z",
-              "End": "2026-12-21T21:37:25.9742419Z",
+              "Start": "2026-12-22T07:28:20.858948Z",
+              "End": "2026-12-22T07:28:20.8901988Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "02B4124C-DED4-4CFC-9D29-FE2C252A2CBA",
-              "ParentId": "2a300ace-7399-4b6a-9348-8d48d3460192",
+              "Id": "4177B09D-B790-415F-B889-555D2D14198F",
+              "ParentId": "1736621c-2f4d-4be9-959b-49c2044c08e3",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:25.953Z",
-              "End": "2026-12-21T21:37:25.96Z"
+              "Start": "2026-12-22T07:28:20.88Z",
+              "End": "2026-12-22T07:28:20.883Z"
             },
             {
-              "Id": "AD8419B8-0EF4-4402-9F5C-029828F9F1D5",
-              "ParentId": "02B4124C-DED4-4CFC-9D29-FE2C252A2CBA",
+              "Id": "44BC3713-4D17-4D86-BC02-B45E7218FEC4",
+              "ParentId": "4177B09D-B790-415F-B889-555D2D14198F",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:25.96Z",
-              "End": "2026-12-21T21:37:25.96Z"
+              "Start": "2026-12-22T07:28:20.883Z",
+              "End": "2026-12-22T07:28:20.883Z"
             }
           ]
         },
@@ -29817,8 +29817,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:26.522Z",
-        "rootActivityId": "2e53522c-006d-45ab-b05d-3c5decaee4f2",
+        "timestamp": "2026-12-22T07:28:21.563Z",
+        "rootActivityId": "8211253d-f2cc-4d8d-bbc1-c5a39928d87b",
         "descriptor": {
           "Select": [
             {
@@ -29833,38 +29833,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "6022ac0e-cd00-49a5-9022-d736d2594a68",
+              "Id": "4fd9f350-3da8-430b-9fc0-a429522aea05",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:26.5221365Z",
-              "End": "2026-12-21T21:37:26.5377696Z"
+              "Start": "2026-12-22T07:28:21.5631523Z",
+              "End": "2026-12-22T07:28:21.5943874Z"
             },
             {
-              "Id": "2717fac4-0fa6-4270-b2c3-7b5ef5ae1805",
-              "ParentId": "6022ac0e-cd00-49a5-9022-d736d2594a68",
+              "Id": "f24e62af-4b71-45a9-b759-cb8730a84ef9",
+              "ParentId": "4fd9f350-3da8-430b-9fc0-a429522aea05",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:26.5221365Z",
-              "End": "2026-12-21T21:37:26.5377696Z",
+              "Start": "2026-12-22T07:28:21.578765Z",
+              "End": "2026-12-22T07:28:21.5943874Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "D4A56778-DC51-4ABE-B030-F4D255A97783",
-              "ParentId": "2717fac4-0fa6-4270-b2c3-7b5ef5ae1805",
+              "Id": "68D63D46-487A-432E-93FC-757D49C20691",
+              "ParentId": "f24e62af-4b71-45a9-b759-cb8730a84ef9",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:26.54Z",
-              "End": "2026-12-21T21:37:26.543Z"
+              "Start": "2026-12-22T07:28:21.597Z",
+              "End": "2026-12-22T07:28:21.597Z"
             },
             {
-              "Id": "6F0A0B4A-D687-4F94-853F-39F63B1F79E0",
-              "ParentId": "D4A56778-DC51-4ABE-B030-F4D255A97783",
+              "Id": "8761CD68-D03F-4B84-B852-5A98B1F69457",
+              "ParentId": "68D63D46-487A-432E-93FC-757D49C20691",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:26.543Z",
-              "End": "2026-12-21T21:37:26.543Z"
+              "Start": "2026-12-22T07:28:21.597Z",
+              "End": "2026-12-22T07:28:21.597Z"
             }
           ]
         },
@@ -29917,8 +29917,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:27.132Z",
-        "rootActivityId": "44103f95-688e-4fdd-a906-488732a79c92",
+        "timestamp": "2026-12-22T07:28:22.307Z",
+        "rootActivityId": "51fa46bd-0202-49de-8e11-68b7c1d54d2d",
         "descriptor": {
           "Select": [
             {
@@ -29934,38 +29934,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "a9c20977-2877-4f04-abff-ec76dd2bb3d4",
+              "Id": "0ad9c082-2155-41e8-ac82-61544930fc78",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:27.132556Z",
-              "End": "2026-12-21T21:37:27.1599689Z"
+              "Start": "2026-12-22T07:28:22.3077719Z",
+              "End": "2026-12-22T07:28:22.3289693Z"
             },
             {
-              "Id": "a085e55b-1878-47b6-98e3-21bf498e497a",
-              "ParentId": "a9c20977-2877-4f04-abff-ec76dd2bb3d4",
+              "Id": "ef1e3e36-9153-4f16-8110-457ad173f676",
+              "ParentId": "0ad9c082-2155-41e8-ac82-61544930fc78",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:27.132556Z",
-              "End": "2026-12-21T21:37:27.1594564Z",
+              "Start": "2026-12-22T07:28:22.3077719Z",
+              "End": "2026-12-22T07:28:22.3289693Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "3BFF937D-B841-48A4-8E31-C611F040DE31",
-              "ParentId": "a085e55b-1878-47b6-98e3-21bf498e497a",
+              "Id": "9E3C6523-D1A6-4011-8E6A-8B25BB91F6C1",
+              "ParentId": "ef1e3e36-9153-4f16-8110-457ad173f676",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:27.153Z",
-              "End": "2026-12-21T21:37:27.157Z"
+              "Start": "2026-12-22T07:28:22.33Z",
+              "End": "2026-12-22T07:28:22.33Z"
             },
             {
-              "Id": "ED0F1893-6813-4F56-B194-0EE5E8ADFE58",
-              "ParentId": "3BFF937D-B841-48A4-8E31-C611F040DE31",
+              "Id": "B4D52FF0-5FFF-41A0-B522-84D1610E088E",
+              "ParentId": "9E3C6523-D1A6-4011-8E6A-8B25BB91F6C1",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:27.153Z",
-              "End": "2026-12-21T21:37:27.157Z"
+              "Start": "2026-12-22T07:28:22.33Z",
+              "End": "2026-12-22T07:28:22.33Z"
             }
           ]
         },
@@ -31228,8 +31228,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:27.711Z",
-        "rootActivityId": "db5369d1-f3a0-4e1a-a16a-227ede59407e",
+        "timestamp": "2026-12-22T07:28:23Z",
+        "rootActivityId": "8bdfae33-a357-48da-9039-1397be5392bf",
         "descriptor": {
           "Select": [
             {
@@ -31390,38 +31390,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "38919e19-1fe8-489a-b63d-9efb302ad5ca",
+              "Id": "f58bf49b-6ce5-4521-bbbc-d80f9bf4860f",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:27.7114614Z",
-              "End": "2026-12-21T21:37:27.7583339Z"
+              "Start": "2026-12-22T07:28:23.0008618Z",
+              "End": "2026-12-22T07:28:23.0321208Z"
             },
             {
-              "Id": "1acc9a4d-f8aa-4434-8716-58c9147d82c3",
-              "ParentId": "38919e19-1fe8-489a-b63d-9efb302ad5ca",
+              "Id": "43e1fc27-dce3-4bc1-8c98-053ccbbfcbb5",
+              "ParentId": "f58bf49b-6ce5-4521-bbbc-d80f9bf4860f",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:27.7114614Z",
-              "End": "2026-12-21T21:37:27.7583339Z",
+              "Start": "2026-12-22T07:28:23.0008618Z",
+              "End": "2026-12-22T07:28:23.0321208Z",
               "Metrics": {
                 "RowCount": 151
               }
             },
             {
-              "Id": "6E6896AF-48A4-44F9-AD1E-12E57602CC03",
-              "ParentId": "1acc9a4d-f8aa-4434-8716-58c9147d82c3",
+              "Id": "D160676B-E37D-41CF-A16B-B8D49B3E2E48",
+              "ParentId": "43e1fc27-dce3-4bc1-8c98-053ccbbfcbb5",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:27.733Z",
-              "End": "2026-12-21T21:37:27.74Z"
+              "Start": "2026-12-22T07:28:23.027Z",
+              "End": "2026-12-22T07:28:23.033Z"
             },
             {
-              "Id": "90368096-4A18-41AA-9304-66B4CECEF691",
-              "ParentId": "6E6896AF-48A4-44F9-AD1E-12E57602CC03",
+              "Id": "6C038B0B-DC46-4604-99FA-7CA1FEA89614",
+              "ParentId": "D160676B-E37D-41CF-A16B-B8D49B3E2E48",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:27.74Z",
-              "End": "2026-12-21T21:37:27.74Z"
+              "Start": "2026-12-22T07:28:23.033Z",
+              "End": "2026-12-22T07:28:23.033Z"
             }
           ]
         },
@@ -32710,8 +32710,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:28.399Z",
-        "rootActivityId": "c899b94e-780a-434e-bdbb-27a47308b9b1",
+        "timestamp": "2026-12-22T07:28:23.86Z",
+        "rootActivityId": "2f812ebd-0017-47e7-989a-b4bfd523c011",
         "descriptor": {
           "Select": [
             {
@@ -32727,38 +32727,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "4890b511-d1d7-4269-a657-fc34747012db",
+              "Id": "c6b9dc04-adbd-4691-a745-b8875540645c",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:28.3993098Z",
-              "End": "2026-12-21T21:37:28.4305632Z"
+              "Start": "2026-12-22T07:28:23.8606286Z",
+              "End": "2026-12-22T07:28:23.8918732Z"
             },
             {
-              "Id": "653e980f-0a0b-4711-8cb8-062edf391955",
-              "ParentId": "4890b511-d1d7-4269-a657-fc34747012db",
+              "Id": "d0fd61f4-e8e6-4222-aeed-5c14acfa5a92",
+              "ParentId": "c6b9dc04-adbd-4691-a745-b8875540645c",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:28.3993098Z",
-              "End": "2026-12-21T21:37:28.4305632Z",
+              "Start": "2026-12-22T07:28:23.8606286Z",
+              "End": "2026-12-22T07:28:23.8918732Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "99E49D3E-81FA-4B2A-8A25-6B24F642A552",
-              "ParentId": "653e980f-0a0b-4711-8cb8-062edf391955",
+              "Id": "8AF00A14-ABE7-4642-A5B8-726A235BF7D7",
+              "ParentId": "d0fd61f4-e8e6-4222-aeed-5c14acfa5a92",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:28.423Z",
-              "End": "2026-12-21T21:37:28.427Z"
+              "Start": "2026-12-22T07:28:23.887Z",
+              "End": "2026-12-22T07:28:23.89Z"
             },
             {
-              "Id": "82F81CE2-CD10-4AAC-850E-80B19A3EF414",
-              "ParentId": "99E49D3E-81FA-4B2A-8A25-6B24F642A552",
+              "Id": "8EB0663A-D49E-4327-AC15-76E61006A641",
+              "ParentId": "8AF00A14-ABE7-4642-A5B8-726A235BF7D7",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:28.427Z",
-              "End": "2026-12-21T21:37:28.427Z"
+              "Start": "2026-12-22T07:28:23.89Z",
+              "End": "2026-12-22T07:28:23.89Z"
             }
           ]
         },
@@ -32811,8 +32811,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:28.946Z",
-        "rootActivityId": "39d22d1c-c3ea-4d47-b278-c5fa9ea445c2",
+        "timestamp": "2026-12-22T07:28:24.595Z",
+        "rootActivityId": "3c536041-0cb6-446e-9cbc-68f69baf3226",
         "descriptor": {
           "Select": [
             {
@@ -32828,38 +32828,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "5c06cde6-5358-488e-bc30-08bfc5d08de4",
+              "Id": "35c5026a-2388-4184-a743-a0c6b5547479",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:28.9468223Z",
-              "End": "2026-12-21T21:37:28.9624571Z"
+              "Start": "2026-12-22T07:28:24.5955575Z",
+              "End": "2026-12-22T07:28:24.6268133Z"
             },
             {
-              "Id": "e08da4c5-c19c-4cfc-a0fa-e6dfe9fb0414",
-              "ParentId": "5c06cde6-5358-488e-bc30-08bfc5d08de4",
+              "Id": "dd7f7052-f0db-4c74-9ff3-a7d69b627ad7",
+              "ParentId": "35c5026a-2388-4184-a743-a0c6b5547479",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:28.9468223Z",
-              "End": "2026-12-21T21:37:28.9624571Z",
+              "Start": "2026-12-22T07:28:24.5955575Z",
+              "End": "2026-12-22T07:28:24.6268133Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "5AFA1BFE-4E0B-4381-A726-4F965DF433E8",
-              "ParentId": "e08da4c5-c19c-4cfc-a0fa-e6dfe9fb0414",
+              "Id": "604621CE-6D20-41AC-88A4-1D6045893560",
+              "ParentId": "dd7f7052-f0db-4c74-9ff3-a7d69b627ad7",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:28.967Z",
-              "End": "2026-12-21T21:37:28.97Z"
+              "Start": "2026-12-22T07:28:24.62Z",
+              "End": "2026-12-22T07:28:24.623Z"
             },
             {
-              "Id": "8807E779-D14F-4E26-B334-2E0F2BF59189",
-              "ParentId": "5AFA1BFE-4E0B-4381-A726-4F965DF433E8",
+              "Id": "80F8BDDA-1AF1-4B36-BB14-AA47D4935645",
+              "ParentId": "604621CE-6D20-41AC-88A4-1D6045893560",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:28.97Z",
-              "End": "2026-12-21T21:37:28.97Z"
+              "Start": "2026-12-22T07:28:24.623Z",
+              "End": "2026-12-22T07:28:24.623Z"
             }
           ]
         },
@@ -32912,8 +32912,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:29.493Z",
-        "rootActivityId": "b09a9c93-c884-41d5-bd2e-4eb656f53cae",
+        "timestamp": "2026-12-22T07:28:25.268Z",
+        "rootActivityId": "484640ef-7c50-434a-9828-12d5ce87f971",
         "descriptor": {
           "Select": [
             {
@@ -32929,38 +32929,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "a951a2c4-0391-4eb2-83b1-839ed238f654",
+              "Id": "563d5637-2636-4dac-a392-a410d2b576f6",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:29.4937177Z",
-              "End": "2026-12-21T21:37:29.5249593Z"
+              "Start": "2026-12-22T07:28:25.2689151Z",
+              "End": "2026-12-22T07:28:25.2946777Z"
             },
             {
-              "Id": "f493c831-8fce-4bc8-916a-d43791ad19a8",
-              "ParentId": "a951a2c4-0391-4eb2-83b1-839ed238f654",
+              "Id": "cf7f1920-7ccf-4352-b366-5dd8a87adcc4",
+              "ParentId": "563d5637-2636-4dac-a392-a410d2b576f6",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:29.5093362Z",
-              "End": "2026-12-21T21:37:29.5249593Z",
+              "Start": "2026-12-22T07:28:25.2689151Z",
+              "End": "2026-12-22T07:28:25.2946777Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "390030BC-848E-4A43-AF1D-EA8FDB3B2B2A",
-              "ParentId": "f493c831-8fce-4bc8-916a-d43791ad19a8",
+              "Id": "B80EC0C2-310B-4C37-AFBC-7C844BF6B168",
+              "ParentId": "cf7f1920-7ccf-4352-b366-5dd8a87adcc4",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:29.527Z",
-              "End": "2026-12-21T21:37:29.53Z"
+              "Start": "2026-12-22T07:28:25.29Z",
+              "End": "2026-12-22T07:28:25.293Z"
             },
             {
-              "Id": "B3F3DE34-F29F-4C85-A6AF-29281612F048",
-              "ParentId": "390030BC-848E-4A43-AF1D-EA8FDB3B2B2A",
+              "Id": "62977DE2-0F31-4028-8DC9-6E31F5AAB19C",
+              "ParentId": "B80EC0C2-310B-4C37-AFBC-7C844BF6B168",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:29.53Z",
-              "End": "2026-12-21T21:37:29.53Z"
+              "Start": "2026-12-22T07:28:25.293Z",
+              "End": "2026-12-22T07:28:25.293Z"
             }
           ]
         },
@@ -33013,8 +33013,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:30.072Z",
-        "rootActivityId": "c3a62e91-3acc-4628-bd57-2eafb8422f49",
+        "timestamp": "2026-12-22T07:28:26.003Z",
+        "rootActivityId": "1685258a-1b19-47c9-bcfc-364633cc6aa4",
         "descriptor": {
           "Select": [
             {
@@ -33030,38 +33030,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "49eb3c5a-3f7d-4e88-854f-426bdb3e6383",
+              "Id": "4a72eb59-b470-4fb7-9053-206e2ae779ac",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:30.0720005Z",
-              "End": "2026-12-21T21:37:30.103259Z"
+              "Start": "2026-12-22T07:28:26.0038981Z",
+              "End": "2026-12-22T07:28:26.019528Z"
             },
             {
-              "Id": "9745af1d-0289-4e1c-8838-0f055f3a4389",
-              "ParentId": "49eb3c5a-3f7d-4e88-854f-426bdb3e6383",
+              "Id": "ca76f32d-95c4-408f-a148-845713a265e5",
+              "ParentId": "4a72eb59-b470-4fb7-9053-206e2ae779ac",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:30.0876288Z",
-              "End": "2026-12-21T21:37:30.103259Z",
+              "Start": "2026-12-22T07:28:26.0038981Z",
+              "End": "2026-12-22T07:28:26.019528Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "070952D1-8E7C-40A9-8AFC-7BC9B881845E",
-              "ParentId": "9745af1d-0289-4e1c-8838-0f055f3a4389",
+              "Id": "AEE26AF3-2A67-41FB-AE93-86DF265DE370",
+              "ParentId": "ca76f32d-95c4-408f-a148-845713a265e5",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:30.103Z",
-              "End": "2026-12-21T21:37:30.107Z"
+              "Start": "2026-12-22T07:28:26.027Z",
+              "End": "2026-12-22T07:28:26.03Z"
             },
             {
-              "Id": "914E61A0-39CE-42EA-9787-EBF056147DFE",
-              "ParentId": "070952D1-8E7C-40A9-8AFC-7BC9B881845E",
+              "Id": "FA8D6C65-D19D-4CAD-AE83-41A4350EDFDE",
+              "ParentId": "AEE26AF3-2A67-41FB-AE93-86DF265DE370",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:30.107Z",
-              "End": "2026-12-21T21:37:30.107Z"
+              "Start": "2026-12-22T07:28:26.03Z",
+              "End": "2026-12-22T07:28:26.03Z"
             }
           ]
         },
@@ -33114,8 +33114,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:30.666Z",
-        "rootActivityId": "38cb0a69-6ded-46bb-ab16-5403589ee1ab",
+        "timestamp": "2026-12-22T07:28:26.707Z",
+        "rootActivityId": "5c898e44-b0bb-446e-8933-c4b3b8ff67d1",
         "descriptor": {
           "Select": [
             {
@@ -33130,38 +33130,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "10e65ae7-f6c1-44d4-85ef-c390fa65c198",
+              "Id": "4b86eb98-09b5-4cde-9fed-494f463df17d",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:30.6663629Z",
-              "End": "2026-12-21T21:37:30.6980532Z"
+              "Start": "2026-12-22T07:28:26.7071438Z",
+              "End": "2026-12-22T07:28:26.7227494Z"
             },
             {
-              "Id": "5def872e-1e97-4bda-b6fa-ea83b06b45d7",
-              "ParentId": "10e65ae7-f6c1-44d4-85ef-c390fa65c198",
+              "Id": "f5ad201a-a4aa-4460-8d07-b1cdd5103c29",
+              "ParentId": "4b86eb98-09b5-4cde-9fed-494f463df17d",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:30.6663629Z",
-              "End": "2026-12-21T21:37:30.6980532Z",
+              "Start": "2026-12-22T07:28:26.7071438Z",
+              "End": "2026-12-22T07:28:26.7227494Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "4638BE64-92B7-45FD-B854-B97DD7CEC50E",
-              "ParentId": "5def872e-1e97-4bda-b6fa-ea83b06b45d7",
+              "Id": "FAF76912-89D7-47A1-9496-4C231497E844",
+              "ParentId": "f5ad201a-a4aa-4460-8d07-b1cdd5103c29",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:30.687Z",
-              "End": "2026-12-21T21:37:30.69Z"
+              "Start": "2026-12-22T07:28:26.73Z",
+              "End": "2026-12-22T07:28:26.733Z"
             },
             {
-              "Id": "AFE1B139-BD8D-4D90-AE96-5DFE11069A52",
-              "ParentId": "4638BE64-92B7-45FD-B854-B97DD7CEC50E",
+              "Id": "820F64B3-4B53-4BB4-8A0A-6972305C2AB9",
+              "ParentId": "FAF76912-89D7-47A1-9496-4C231497E844",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:30.69Z",
-              "End": "2026-12-21T21:37:30.69Z"
+              "Start": "2026-12-22T07:28:26.733Z",
+              "End": "2026-12-22T07:28:26.733Z"
             }
           ]
         },
@@ -35144,8 +35144,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:31.261Z",
-        "rootActivityId": "2e53548c-dbd3-46cf-ad00-ff0549007322",
+        "timestamp": "2026-12-22T07:28:27.396Z",
+        "rootActivityId": "fac0e5d7-3987-42ca-98a7-98d6a4e30d7c",
         "descriptor": {
           "Select": [
             {
@@ -35306,38 +35306,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "42f71cc2-68e5-4790-a56b-882f36db70b0",
+              "Id": "abf0bc92-a2ee-49d0-b8c1-09240cead2b2",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:31.2610545Z",
-              "End": "2026-12-21T21:37:31.3079344Z"
+              "Start": "2026-12-22T07:28:27.3961118Z",
+              "End": "2026-12-22T07:28:27.474237Z"
             },
             {
-              "Id": "1814cf89-17a3-47b5-b909-7004967dce71",
-              "ParentId": "42f71cc2-68e5-4790-a56b-882f36db70b0",
+              "Id": "d248801e-1d83-4078-b9ec-cd25e17ec17b",
+              "ParentId": "abf0bc92-a2ee-49d0-b8c1-09240cead2b2",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:31.2766844Z",
-              "End": "2026-12-21T21:37:31.2923146Z",
+              "Start": "2026-12-22T07:28:27.4117379Z",
+              "End": "2026-12-22T07:28:27.4586117Z",
               "Metrics": {
                 "RowCount": 241
               }
             },
             {
-              "Id": "F430F1CF-236F-4C55-A622-82D256639214",
-              "ParentId": "1814cf89-17a3-47b5-b909-7004967dce71",
+              "Id": "71E6C51C-8C0A-437B-AD88-F5EE14E237AB",
+              "ParentId": "d248801e-1d83-4078-b9ec-cd25e17ec17b",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:31.293Z",
-              "End": "2026-12-21T21:37:31.297Z"
+              "Start": "2026-12-22T07:28:27.433Z",
+              "End": "2026-12-22T07:28:27.437Z"
             },
             {
-              "Id": "EF899F1A-77E9-4CCA-BB75-C5BA602D1B47",
-              "ParentId": "F430F1CF-236F-4C55-A622-82D256639214",
+              "Id": "4A70261A-276A-4E0F-BF8A-CE133C973310",
+              "ParentId": "71E6C51C-8C0A-437B-AD88-F5EE14E237AB",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:31.297Z",
-              "End": "2026-12-21T21:37:31.297Z"
+              "Start": "2026-12-22T07:28:27.437Z",
+              "End": "2026-12-22T07:28:27.437Z"
             }
           ]
         },
@@ -37275,8 +37275,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:31.949Z",
-        "rootActivityId": "81cad497-b972-4c21-a54e-48b0c8693f01",
+        "timestamp": "2026-12-22T07:28:28.296Z",
+        "rootActivityId": "5334498e-243f-40cb-bd12-fcff550bc6db",
         "descriptor": {
           "Select": [
             {
@@ -37292,38 +37292,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "ddb46174-bcaa-4fdf-80f1-28dd2b86dfbc",
+              "Id": "c3a44906-d813-482c-94a1-af24782673de",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:31.9490765Z",
-              "End": "2026-12-21T21:37:31.9803294Z"
+              "Start": "2026-12-22T07:28:28.296932Z",
+              "End": "2026-12-22T07:28:28.3184868Z"
             },
             {
-              "Id": "13fa9733-b803-4eec-9871-8f5b5266dc98",
-              "ParentId": "ddb46174-bcaa-4fdf-80f1-28dd2b86dfbc",
+              "Id": "ad42d1f4-20fb-4537-a19c-c02e9addbcd1",
+              "ParentId": "c3a44906-d813-482c-94a1-af24782673de",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:31.9647034Z",
-              "End": "2026-12-21T21:37:31.9803294Z",
+              "Start": "2026-12-22T07:28:28.296932Z",
+              "End": "2026-12-22T07:28:28.3184868Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "F0F4D52E-1DA2-4766-94B0-65CB7D0C12D1",
-              "ParentId": "13fa9733-b803-4eec-9871-8f5b5266dc98",
+              "Id": "E4D0F51D-7580-4ADA-9EC5-8C223568E774",
+              "ParentId": "ad42d1f4-20fb-4537-a19c-c02e9addbcd1",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:31.987Z",
-              "End": "2026-12-21T21:37:31.987Z"
+              "Start": "2026-12-22T07:28:28.317Z",
+              "End": "2026-12-22T07:28:28.317Z"
             },
             {
-              "Id": "B6337EC4-4F66-4D59-8C41-58B2BA91999D",
-              "ParentId": "F0F4D52E-1DA2-4766-94B0-65CB7D0C12D1",
+              "Id": "F330EFF7-C3B0-4BED-97DC-B97309511FEE",
+              "ParentId": "E4D0F51D-7580-4ADA-9EC5-8C223568E774",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:31.987Z",
-              "End": "2026-12-21T21:37:31.987Z"
+              "Start": "2026-12-22T07:28:28.317Z",
+              "End": "2026-12-22T07:28:28.317Z"
             }
           ]
         },
@@ -37376,8 +37376,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:32.528Z",
-        "rootActivityId": "aec65e11-9c3b-4159-ac9e-41441413c62e",
+        "timestamp": "2026-12-22T07:28:29.037Z",
+        "rootActivityId": "c946b652-474d-4cf1-8c90-f9328dbf43d8",
         "descriptor": {
           "Select": [
             {
@@ -37393,38 +37393,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "3322eb05-f1ed-4b4f-b6f0-cf926cb42125",
+              "Id": "a86e289d-4126-4a3e-9dfc-d579fb1fb051",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:32.5289427Z",
-              "End": "2026-12-21T21:37:32.5601945Z"
+              "Start": "2026-12-22T07:28:29.0372781Z",
+              "End": "2026-12-22T07:28:29.0685351Z"
             },
             {
-              "Id": "09fbe15d-eb09-4417-8a2e-f9e7682788d4",
-              "ParentId": "3322eb05-f1ed-4b4f-b6f0-cf926cb42125",
+              "Id": "ae075dc1-1a54-4c25-822e-784e2d18f163",
+              "ParentId": "a86e289d-4126-4a3e-9dfc-d579fb1fb051",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:32.5445693Z",
-              "End": "2026-12-21T21:37:32.5601945Z",
+              "Start": "2026-12-22T07:28:29.0372781Z",
+              "End": "2026-12-22T07:28:29.0685351Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "62598729-AAD4-40CA-9FD9-FF8575698749",
-              "ParentId": "09fbe15d-eb09-4417-8a2e-f9e7682788d4",
+              "Id": "0B59B183-3F4F-4A1B-9D67-A02BAB7F4EA7",
+              "ParentId": "ae075dc1-1a54-4c25-822e-784e2d18f163",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:32.56Z",
-              "End": "2026-12-21T21:37:32.56Z"
+              "Start": "2026-12-22T07:28:29.067Z",
+              "End": "2026-12-22T07:28:29.07Z"
             },
             {
-              "Id": "477FDF30-F657-48CA-9CDE-18649B62AB7C",
-              "ParentId": "62598729-AAD4-40CA-9FD9-FF8575698749",
+              "Id": "FB261370-E556-49DA-9202-417FCF2064B1",
+              "ParentId": "0B59B183-3F4F-4A1B-9D67-A02BAB7F4EA7",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:32.56Z",
-              "End": "2026-12-21T21:37:32.56Z"
+              "Start": "2026-12-22T07:28:29.07Z",
+              "End": "2026-12-22T07:28:29.07Z"
             }
           ]
         },
@@ -37477,8 +37477,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:33.123Z",
-        "rootActivityId": "8b35f65d-7c49-4626-9432-acd047fba2d3",
+        "timestamp": "2026-12-22T07:28:29.772Z",
+        "rootActivityId": "8fc0487f-42c1-4bc9-ad49-25e4e88d30c5",
         "descriptor": {
           "Select": [
             {
@@ -37494,38 +37494,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "3589b25a-8cb1-4905-b5a8-5ba55a2e81bd",
+              "Id": "6a3666b4-ee09-491e-868e-6733c0b324eb",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:33.1237007Z",
-              "End": "2026-12-21T21:37:33.1393215Z"
+              "Start": "2026-12-22T07:28:29.7727481Z",
+              "End": "2026-12-22T07:28:29.7984517Z"
             },
             {
-              "Id": "c1be6609-3b8d-4cbd-9e52-e5b1679a6d74",
-              "ParentId": "3589b25a-8cb1-4905-b5a8-5ba55a2e81bd",
+              "Id": "7663e4a7-1169-4ade-8b92-1cc48677eada",
+              "ParentId": "6a3666b4-ee09-491e-868e-6733c0b324eb",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:33.1237007Z",
-              "End": "2026-12-21T21:37:33.1393215Z",
+              "Start": "2026-12-22T07:28:29.7727481Z",
+              "End": "2026-12-22T07:28:29.7984517Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "283648C1-9E90-437A-BFB4-F172DFB1CD1B",
-              "ParentId": "c1be6609-3b8d-4cbd-9e52-e5b1679a6d74",
+              "Id": "E6A638BE-6DAE-41FE-9DD1-416966A5980D",
+              "ParentId": "7663e4a7-1169-4ade-8b92-1cc48677eada",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:33.147Z",
-              "End": "2026-12-21T21:37:33.15Z"
+              "Start": "2026-12-22T07:28:29.797Z",
+              "End": "2026-12-22T07:28:29.8Z"
             },
             {
-              "Id": "DFD672DD-7B14-462D-8917-25F741D5B469",
-              "ParentId": "283648C1-9E90-437A-BFB4-F172DFB1CD1B",
+              "Id": "9854E879-8B90-4CCA-B878-904E84809C8D",
+              "ParentId": "E6A638BE-6DAE-41FE-9DD1-416966A5980D",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:33.15Z",
-              "End": "2026-12-21T21:37:33.15Z"
+              "Start": "2026-12-22T07:28:29.8Z",
+              "End": "2026-12-22T07:28:29.8Z"
             }
           ]
         },
@@ -37578,8 +37578,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:33.701Z",
-        "rootActivityId": "298c5f0b-c53a-4fa1-8125-11d7780a32c7",
+        "timestamp": "2026-12-22T07:28:30.539Z",
+        "rootActivityId": "d6f7dde5-be53-41ab-ae14-5da84752710a",
         "descriptor": {
           "Select": [
             {
@@ -37594,38 +37594,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "7c50c98a-20ec-403b-bf76-a4a2f679aa09",
+              "Id": "fdb13c1a-9e41-4377-a915-6f026e51c96d",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:33.701956Z",
-              "End": "2026-12-21T21:37:33.717604Z"
+              "Start": "2026-12-22T07:28:30.5398802Z",
+              "End": "2026-12-22T07:28:30.5711246Z"
             },
             {
-              "Id": "0cebfe95-19cd-4e5e-a4e2-4960c1c3ed33",
-              "ParentId": "7c50c98a-20ec-403b-bf76-a4a2f679aa09",
+              "Id": "7f4de526-50d9-4585-b527-25984799b849",
+              "ParentId": "fdb13c1a-9e41-4377-a915-6f026e51c96d",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:33.701956Z",
-              "End": "2026-12-21T21:37:33.717604Z",
+              "Start": "2026-12-22T07:28:30.5398802Z",
+              "End": "2026-12-22T07:28:30.5555001Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "686DB23B-EAD1-4EAA-901C-D23FBD338CCF",
-              "ParentId": "0cebfe95-19cd-4e5e-a4e2-4960c1c3ed33",
+              "Id": "7AAF7015-E5D2-49E9-9ED1-F6DF83D4E0A2",
+              "ParentId": "7f4de526-50d9-4585-b527-25984799b849",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:33.727Z",
-              "End": "2026-12-21T21:37:33.727Z"
+              "Start": "2026-12-22T07:28:30.563Z",
+              "End": "2026-12-22T07:28:30.567Z"
             },
             {
-              "Id": "0820F076-35AF-4D68-8733-9F6A8AD09AE2",
-              "ParentId": "686DB23B-EAD1-4EAA-901C-D23FBD338CCF",
+              "Id": "FB84CCC6-3E05-4952-8B9B-9B38B4A047C2",
+              "ParentId": "7AAF7015-E5D2-49E9-9ED1-F6DF83D4E0A2",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:33.727Z",
-              "End": "2026-12-21T21:37:33.727Z"
+              "Start": "2026-12-22T07:28:30.567Z",
+              "End": "2026-12-22T07:28:30.567Z"
             }
           ]
         },
@@ -37678,8 +37678,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:34.312Z",
-        "rootActivityId": "a065b980-db77-4cf4-8b58-eb35f5d1a47f",
+        "timestamp": "2026-12-22T07:28:31.259Z",
+        "rootActivityId": "241e903c-cea8-44aa-ab73-3ed872991ecd",
         "descriptor": {
           "Select": [
             {
@@ -37695,38 +37695,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "d26e3a5b-8154-43fe-8c1a-8f3cf2396138",
+              "Id": "71070037-3a73-4ff3-b24f-0da12aa885f1",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:34.3120712Z",
-              "End": "2026-12-21T21:37:34.3427476Z"
+              "Start": "2026-12-22T07:28:31.2591493Z",
+              "End": "2026-12-22T07:28:31.2747697Z"
             },
             {
-              "Id": "96560a73-ef56-4aec-b909-bc0a42bc44a2",
-              "ParentId": "d26e3a5b-8154-43fe-8c1a-8f3cf2396138",
+              "Id": "a5b782f6-d1c2-4dcd-852e-5057a8a0463d",
+              "ParentId": "71070037-3a73-4ff3-b24f-0da12aa885f1",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:34.3120712Z",
-              "End": "2026-12-21T21:37:34.3427476Z",
+              "Start": "2026-12-22T07:28:31.2591493Z",
+              "End": "2026-12-22T07:28:31.2747697Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "4DCE8C5A-FB26-47AE-93E9-1C247A0DEA43",
-              "ParentId": "96560a73-ef56-4aec-b909-bc0a42bc44a2",
+              "Id": "3F81B55E-0D8E-41B3-AD44-268007BA4E47",
+              "ParentId": "a5b782f6-d1c2-4dcd-852e-5057a8a0463d",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:34.34Z",
-              "End": "2026-12-21T21:37:34.343Z"
+              "Start": "2026-12-22T07:28:31.28Z",
+              "End": "2026-12-22T07:28:31.283Z"
             },
             {
-              "Id": "2DA3B9E7-3656-4B4C-8E46-0308E3184972",
-              "ParentId": "4DCE8C5A-FB26-47AE-93E9-1C247A0DEA43",
+              "Id": "9F142543-F422-47F7-AF0F-86F1DE88551C",
+              "ParentId": "3F81B55E-0D8E-41B3-AD44-268007BA4E47",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:34.343Z",
-              "End": "2026-12-21T21:37:34.343Z"
+              "Start": "2026-12-22T07:28:31.283Z",
+              "End": "2026-12-22T07:28:31.283Z"
             }
           ]
         },
@@ -38533,8 +38533,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:34.858Z",
-        "rootActivityId": "6bc49792-11e9-43fb-9ef3-d34da875c660",
+        "timestamp": "2026-12-22T07:28:31.963Z",
+        "rootActivityId": "a2286f16-6598-46a5-a5a8-7df60f62a742",
         "descriptor": {
           "Select": [
             {
@@ -38695,38 +38695,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "6bd7aa79-9a0a-42b6-a95d-52c3a4011250",
+              "Id": "1e168b72-58d5-442c-b679-8381907860f8",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:34.8585976Z",
-              "End": "2026-12-21T21:37:34.8898342Z"
+              "Start": "2026-12-22T07:28:31.9632438Z",
+              "End": "2026-12-22T07:28:31.9944789Z"
             },
             {
-              "Id": "a4f29244-ffc0-4730-979a-60beb265a0c2",
-              "ParentId": "6bd7aa79-9a0a-42b6-a95d-52c3a4011250",
+              "Id": "07025849-72a5-43c7-8e08-574c47c9d897",
+              "ParentId": "1e168b72-58d5-442c-b679-8381907860f8",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:34.8585976Z",
-              "End": "2026-12-21T21:37:34.8898342Z",
+              "Start": "2026-12-22T07:28:31.9632438Z",
+              "End": "2026-12-22T07:28:31.9944789Z",
               "Metrics": {
                 "RowCount": 94
               }
             },
             {
-              "Id": "56D758FF-AEFC-4524-865C-0D9347ABFFE2",
-              "ParentId": "a4f29244-ffc0-4730-979a-60beb265a0c2",
+              "Id": "BB3911FD-07BC-455B-BAFA-621674473929",
+              "ParentId": "07025849-72a5-43c7-8e08-574c47c9d897",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:34.883Z",
-              "End": "2026-12-21T21:37:34.89Z"
+              "Start": "2026-12-22T07:28:31.99Z",
+              "End": "2026-12-22T07:28:31.997Z"
             },
             {
-              "Id": "402DF44C-00DB-4A52-9D61-6E53987FBCB7",
-              "ParentId": "56D758FF-AEFC-4524-865C-0D9347ABFFE2",
+              "Id": "C8DFCBFB-0F9C-440D-A47E-FDFE223B6039",
+              "ParentId": "BB3911FD-07BC-455B-BAFA-621674473929",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:34.89Z",
-              "End": "2026-12-21T21:37:34.89Z"
+              "Start": "2026-12-22T07:28:31.997Z",
+              "End": "2026-12-22T07:28:31.997Z"
             }
           ]
         },
@@ -39548,8 +39548,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:35.546Z",
-        "rootActivityId": "becf5961-019b-4256-b4a9-0b2d3ba14ce8",
+        "timestamp": "2026-12-22T07:28:32.854Z",
+        "rootActivityId": "eff2c67d-c36f-4bba-94ec-4be8e9c8debe",
         "descriptor": {
           "Select": [
             {
@@ -39565,38 +39565,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "401d3cf6-5fdb-4c11-a537-2b1fd41414ef",
+              "Id": "bd1a42d9-f85c-4a5f-82b3-a6ff555fa045",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:35.5462326Z",
-              "End": "2026-12-21T21:37:35.5774636Z"
+              "Start": "2026-12-22T07:28:32.8540722Z",
+              "End": "2026-12-22T07:28:32.8853204Z"
             },
             {
-              "Id": "e7ec9227-423d-4b31-9174-5104da53ca36",
-              "ParentId": "401d3cf6-5fdb-4c11-a537-2b1fd41414ef",
+              "Id": "93234d83-2188-45c9-9122-4b40d432478e",
+              "ParentId": "bd1a42d9-f85c-4a5f-82b3-a6ff555fa045",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:35.5462326Z",
-              "End": "2026-12-21T21:37:35.5774636Z",
+              "Start": "2026-12-22T07:28:32.8540722Z",
+              "End": "2026-12-22T07:28:32.8853204Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "05C43585-7AB3-48CA-B051-BD3527A4C5D2",
-              "ParentId": "e7ec9227-423d-4b31-9174-5104da53ca36",
+              "Id": "C3E246CF-97A2-4CF9-A15F-93D5AC3B3624",
+              "ParentId": "93234d83-2188-45c9-9122-4b40d432478e",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:35.57Z",
-              "End": "2026-12-21T21:37:35.573Z"
+              "Start": "2026-12-22T07:28:32.883Z",
+              "End": "2026-12-22T07:28:32.887Z"
             },
             {
-              "Id": "8C9DCC6B-FAD3-4B24-8693-F220096E7650",
-              "ParentId": "05C43585-7AB3-48CA-B051-BD3527A4C5D2",
+              "Id": "217E6A1D-9161-4C2A-856B-75DBA758A212",
+              "ParentId": "C3E246CF-97A2-4CF9-A15F-93D5AC3B3624",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:35.573Z",
-              "End": "2026-12-21T21:37:35.573Z"
+              "Start": "2026-12-22T07:28:32.887Z",
+              "End": "2026-12-22T07:28:32.887Z"
             }
           ]
         },
@@ -39649,8 +39649,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:36.108Z",
-        "rootActivityId": "2a131503-ab48-4068-bb36-a2305fdc45fb",
+        "timestamp": "2026-12-22T07:28:33.542Z",
+        "rootActivityId": "2921e0e9-68e1-44fb-88da-7a72873a6f74",
         "descriptor": {
           "Select": [
             {
@@ -39666,38 +39666,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "e8221f48-a119-4800-9ea9-4105dab715c9",
+              "Id": "6b91e86c-1bb9-4434-8572-df7708214aff",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:36.1087903Z",
-              "End": "2026-12-21T21:37:36.1400418Z"
+              "Start": "2026-12-22T07:28:33.5423185Z",
+              "End": "2026-12-22T07:28:33.5735474Z"
             },
             {
-              "Id": "157d3b2b-d4f7-481f-a65c-bbdb9ad98633",
-              "ParentId": "e8221f48-a119-4800-9ea9-4105dab715c9",
+              "Id": "670f0618-2b22-4963-ac99-5f9af5c42e8c",
+              "ParentId": "6b91e86c-1bb9-4434-8572-df7708214aff",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:36.1087903Z",
-              "End": "2026-12-21T21:37:36.1400418Z",
+              "Start": "2026-12-22T07:28:33.5423185Z",
+              "End": "2026-12-22T07:28:33.5735474Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "ECF6112B-FFCF-40D7-BF2F-7AAA41A48E88",
-              "ParentId": "157d3b2b-d4f7-481f-a65c-bbdb9ad98633",
+              "Id": "459B48B2-4F2E-421B-A560-27AA96B765D8",
+              "ParentId": "670f0618-2b22-4963-ac99-5f9af5c42e8c",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:36.133Z",
-              "End": "2026-12-21T21:37:36.137Z"
+              "Start": "2026-12-22T07:28:33.57Z",
+              "End": "2026-12-22T07:28:33.573Z"
             },
             {
-              "Id": "9B320ADF-F7F9-4F5B-B67A-760E7A000D98",
-              "ParentId": "ECF6112B-FFCF-40D7-BF2F-7AAA41A48E88",
+              "Id": "D00C911A-3A55-4829-A3D0-7CE3EEC604BA",
+              "ParentId": "459B48B2-4F2E-421B-A560-27AA96B765D8",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:36.137Z",
-              "End": "2026-12-21T21:37:36.137Z"
+              "Start": "2026-12-22T07:28:33.573Z",
+              "End": "2026-12-22T07:28:33.573Z"
             }
           ]
         },
@@ -39750,8 +39750,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:36.671Z",
-        "rootActivityId": "66799840-93e7-4c76-a7a0-3c2a958f8fc4",
+        "timestamp": "2026-12-22T07:28:34.226Z",
+        "rootActivityId": "1c342d09-cbf0-4326-af46-591b8b9ee165",
         "descriptor": {
           "Select": [
             {
@@ -39767,38 +39767,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "7b79cb83-60e8-43db-84d3-6d893130a5b2",
+              "Id": "d954fc0a-852c-42f7-8675-96455bcd74cc",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:36.671979Z",
-              "End": "2026-12-21T21:37:36.719348Z"
+              "Start": "2026-12-22T07:28:34.2260766Z",
+              "End": "2026-12-22T07:28:34.2462592Z"
             },
             {
-              "Id": "cf606b4a-f7e3-4d79-8724-deeea439af42",
-              "ParentId": "7b79cb83-60e8-43db-84d3-6d893130a5b2",
+              "Id": "bb33608e-5115-41bd-8370-d741ef028d44",
+              "ParentId": "d954fc0a-852c-42f7-8675-96455bcd74cc",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:36.671979Z",
-              "End": "2026-12-21T21:37:36.719348Z",
+              "Start": "2026-12-22T07:28:34.2260766Z",
+              "End": "2026-12-22T07:28:34.2462592Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "083333F7-2E8D-44FE-A64C-8EE185E8C685",
-              "ParentId": "cf606b4a-f7e3-4d79-8724-deeea439af42",
+              "Id": "6DB94264-9784-41E5-8968-470A323D4D37",
+              "ParentId": "bb33608e-5115-41bd-8370-d741ef028d44",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:36.72Z",
-              "End": "2026-12-21T21:37:36.723Z"
+              "Start": "2026-12-22T07:28:34.243Z",
+              "End": "2026-12-22T07:28:34.247Z"
             },
             {
-              "Id": "08333849-6F3C-42A5-88AC-0DD396087043",
-              "ParentId": "083333F7-2E8D-44FE-A64C-8EE185E8C685",
+              "Id": "8CDA5783-F549-411F-ACA5-FE0C617DFE71",
+              "ParentId": "6DB94264-9784-41E5-8968-470A323D4D37",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:36.723Z",
-              "End": "2026-12-21T21:37:36.723Z"
+              "Start": "2026-12-22T07:28:34.247Z",
+              "End": "2026-12-22T07:28:34.247Z"
             }
           ]
         },
@@ -39851,8 +39851,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:37.261Z",
-        "rootActivityId": "05b4b4d5-409d-4074-b835-5edb18f9b167",
+        "timestamp": "2026-12-22T07:28:34.918Z",
+        "rootActivityId": "0602a1ae-e73f-48ec-8e4f-d63a0f662bd4",
         "descriptor": {
           "Select": [
             {
@@ -39867,38 +39867,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "8385dba5-4486-4087-9d16-a415d81e5f86",
+              "Id": "e2a0b51e-0673-4426-b78d-44a785acefac",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:37.2610085Z",
-              "End": "2026-12-21T21:37:37.2821891Z"
+              "Start": "2026-12-22T07:28:34.9187004Z",
+              "End": "2026-12-22T07:28:34.9499913Z"
             },
             {
-              "Id": "3cb7348f-bc0c-48d9-ae06-dc6fb0caa0cd",
-              "ParentId": "8385dba5-4486-4087-9d16-a415d81e5f86",
+              "Id": "6b204aef-2a99-4453-8f47-98c11fa66aa7",
+              "ParentId": "e2a0b51e-0673-4426-b78d-44a785acefac",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:37.2610085Z",
-              "End": "2026-12-21T21:37:37.2821891Z",
+              "Start": "2026-12-22T07:28:34.9187004Z",
+              "End": "2026-12-22T07:28:34.9499913Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "343650D0-39E7-4E1D-81BA-FBE0F5CB73D7",
-              "ParentId": "3cb7348f-bc0c-48d9-ae06-dc6fb0caa0cd",
+              "Id": "E3FC1470-CF03-414A-AE2B-8BE8F6633257",
+              "ParentId": "6b204aef-2a99-4453-8f47-98c11fa66aa7",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:37.28Z",
-              "End": "2026-12-21T21:37:37.283Z"
+              "Start": "2026-12-22T07:28:34.947Z",
+              "End": "2026-12-22T07:28:34.95Z"
             },
             {
-              "Id": "BF87F3E4-185D-495B-9F45-8A473823BD47",
-              "ParentId": "343650D0-39E7-4E1D-81BA-FBE0F5CB73D7",
+              "Id": "7398340F-25D9-4CCD-A3FA-AE1FC01CA06F",
+              "ParentId": "E3FC1470-CF03-414A-AE2B-8BE8F6633257",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:37.283Z",
-              "End": "2026-12-21T21:37:37.283Z"
+              "Start": "2026-12-22T07:28:34.95Z",
+              "End": "2026-12-22T07:28:34.95Z"
             }
           ]
         },
@@ -39951,8 +39951,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:37.876Z",
-        "rootActivityId": "d45ba61a-4d4a-4843-bf8e-456f5fd06f74",
+        "timestamp": "2026-12-22T07:28:35.67Z",
+        "rootActivityId": "3addd849-425e-4500-aad0-f3ce1018290f",
         "descriptor": {
           "Select": [
             {
@@ -39968,38 +39968,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "1737e56d-1d0c-4d41-bb48-ce9ff8cc5c28",
+              "Id": "09175104-7662-4ca9-b890-652553a2f07b",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:37.8764473Z",
-              "End": "2026-12-21T21:37:37.9077064Z"
+              "Start": "2026-12-22T07:28:35.6702708Z",
+              "End": "2026-12-22T07:28:35.6858964Z"
             },
             {
-              "Id": "d1f78f47-9607-4091-ac80-3529e419ac85",
-              "ParentId": "1737e56d-1d0c-4d41-bb48-ce9ff8cc5c28",
+              "Id": "38911827-cba0-4391-8dfd-e416a32eaa91",
+              "ParentId": "09175104-7662-4ca9-b890-652553a2f07b",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:37.8764473Z",
-              "End": "2026-12-21T21:37:37.9077064Z",
+              "Start": "2026-12-22T07:28:35.6702708Z",
+              "End": "2026-12-22T07:28:35.6858964Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "672B299F-9EBA-48C1-BBDB-857B05C82970",
-              "ParentId": "d1f78f47-9607-4091-ac80-3529e419ac85",
+              "Id": "60C4DC7B-3D8F-4ED7-B414-0B67E985FACA",
+              "ParentId": "38911827-cba0-4391-8dfd-e416a32eaa91",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:37.907Z",
-              "End": "2026-12-21T21:37:37.91Z"
+              "Start": "2026-12-22T07:28:35.693Z",
+              "End": "2026-12-22T07:28:35.693Z"
             },
             {
-              "Id": "5EDCDE35-3519-41A0-900B-9329D41A837C",
-              "ParentId": "672B299F-9EBA-48C1-BBDB-857B05C82970",
+              "Id": "04A6BA92-670E-4623-B494-9AECB2E64DFA",
+              "ParentId": "60C4DC7B-3D8F-4ED7-B414-0B67E985FACA",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:37.91Z",
-              "End": "2026-12-21T21:37:37.91Z"
+              "Start": "2026-12-22T07:28:35.693Z",
+              "End": "2026-12-22T07:28:35.693Z"
             }
           ]
         },
@@ -41718,8 +41718,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:38.439Z",
-        "rootActivityId": "30a76c14-d1e1-41c9-b983-8795360a7c37",
+        "timestamp": "2026-12-22T07:28:36.359Z",
+        "rootActivityId": "6b22fa44-b062-443d-887d-e7c7396557ee",
         "descriptor": {
           "Select": [
             {
@@ -41880,38 +41880,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "0fd50a1d-d61d-4bc5-a412-de163b010819",
+              "Id": "dec2437f-f73b-41ad-ad76-8cff2f1b9fc8",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:38.4394384Z",
-              "End": "2026-12-21T21:37:38.4706926Z"
+              "Start": "2026-12-22T07:28:36.3592531Z",
+              "End": "2026-12-22T07:28:36.4061299Z"
             },
             {
-              "Id": "6614b241-2002-4134-835d-a9b0176e02c0",
-              "ParentId": "0fd50a1d-d61d-4bc5-a412-de163b010819",
+              "Id": "7786c109-f1c7-4a3a-8d06-4ec98bc8fbab",
+              "ParentId": "dec2437f-f73b-41ad-ad76-8cff2f1b9fc8",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:38.4394384Z",
-              "End": "2026-12-21T21:37:38.4706926Z",
+              "Start": "2026-12-22T07:28:36.3592531Z",
+              "End": "2026-12-22T07:28:36.3905125Z",
               "Metrics": {
                 "RowCount": 208
               }
             },
             {
-              "Id": "AA7FAA08-E176-4095-8509-C86DC52176E1",
-              "ParentId": "6614b241-2002-4134-835d-a9b0176e02c0",
+              "Id": "3212FAE2-DD55-420F-BA8C-F7F4CE5BBCF4",
+              "ParentId": "7786c109-f1c7-4a3a-8d06-4ec98bc8fbab",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:38.46Z",
-              "End": "2026-12-21T21:37:38.463Z"
+              "Start": "2026-12-22T07:28:36.393Z",
+              "End": "2026-12-22T07:28:36.4Z"
             },
             {
-              "Id": "30A184E4-A97D-4176-A614-461E40E8DF02",
-              "ParentId": "AA7FAA08-E176-4095-8509-C86DC52176E1",
+              "Id": "3B93DA44-AD04-4A06-AB87-CC793D39D5DE",
+              "ParentId": "3212FAE2-DD55-420F-BA8C-F7F4CE5BBCF4",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:38.463Z",
-              "End": "2026-12-21T21:37:38.463Z"
+              "Start": "2026-12-22T07:28:36.4Z",
+              "End": "2026-12-22T07:28:36.4Z"
             }
           ]
         },
@@ -43625,8 +43625,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:39.127Z",
-        "rootActivityId": "463ce587-6940-470d-b31a-e2ef83eac3f3",
+        "timestamp": "2026-12-22T07:28:37.875Z",
+        "rootActivityId": "b0928510-1ed1-4407-b9a0-d201e48a2f07",
         "descriptor": {
           "Select": [
             {
@@ -43642,38 +43642,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "4c115363-70b3-44d8-bb2a-e727831c84ad",
+              "Id": "60df1744-ae57-495f-823f-d9dedec49316",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:39.1270519Z",
-              "End": "2026-12-21T21:37:39.1426809Z"
+              "Start": "2026-12-22T07:28:37.875573Z",
+              "End": "2026-12-22T07:28:37.9068263Z"
             },
             {
-              "Id": "519ec945-12f8-43dd-94a9-bdf1de189d62",
-              "ParentId": "4c115363-70b3-44d8-bb2a-e727831c84ad",
+              "Id": "843614e0-a508-4e26-885e-783358b8ebcb",
+              "ParentId": "60df1744-ae57-495f-823f-d9dedec49316",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:39.1270519Z",
-              "End": "2026-12-21T21:37:39.1426809Z",
+              "Start": "2026-12-22T07:28:37.8911929Z",
+              "End": "2026-12-22T07:28:37.9068263Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "551FEC82-F3C1-4533-9C8E-E132AE088001",
-              "ParentId": "519ec945-12f8-43dd-94a9-bdf1de189d62",
+              "Id": "ECFAC917-7F95-4C21-B033-176068C72AF3",
+              "ParentId": "843614e0-a508-4e26-885e-783358b8ebcb",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:39.15Z",
-              "End": "2026-12-21T21:37:39.153Z"
+              "Start": "2026-12-22T07:28:37.907Z",
+              "End": "2026-12-22T07:28:37.91Z"
             },
             {
-              "Id": "D772826D-9871-4BBE-9280-70AF548B9CB5",
-              "ParentId": "551FEC82-F3C1-4533-9C8E-E132AE088001",
+              "Id": "19CE20E5-B680-4877-985B-2F972FA40439",
+              "ParentId": "ECFAC917-7F95-4C21-B033-176068C72AF3",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:39.153Z",
-              "End": "2026-12-21T21:37:39.153Z"
+              "Start": "2026-12-22T07:28:37.91Z",
+              "End": "2026-12-22T07:28:37.91Z"
             }
           ]
         },
@@ -43726,8 +43726,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:39.689Z",
-        "rootActivityId": "9d305117-5a3a-40f1-88aa-e9c830436688",
+        "timestamp": "2026-12-22T07:28:38.626Z",
+        "rootActivityId": "abe5628e-a94e-49a6-a719-e8e94b658cc5",
         "descriptor": {
           "Select": [
             {
@@ -43743,38 +43743,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "53288a35-1f88-4779-8c36-eff321506535",
+              "Id": "e17da297-b8c5-43fb-b91e-ea7f4aade455",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:39.6896462Z",
-              "End": "2026-12-21T21:37:39.7053182Z"
+              "Start": "2026-12-22T07:28:38.6261741Z",
+              "End": "2026-12-22T07:28:38.6417925Z"
             },
             {
-              "Id": "01bff521-def7-494c-8d9d-fcdd12a67686",
-              "ParentId": "53288a35-1f88-4779-8c36-eff321506535",
+              "Id": "cf9b96f1-54bf-49bd-8c7f-8bf825577961",
+              "ParentId": "e17da297-b8c5-43fb-b91e-ea7f4aade455",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:39.6896462Z",
-              "End": "2026-12-21T21:37:39.7053182Z",
+              "Start": "2026-12-22T07:28:38.6261741Z",
+              "End": "2026-12-22T07:28:38.6417925Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "1DEEE1BE-D783-4373-8D1A-E6BE6E65159E",
-              "ParentId": "01bff521-def7-494c-8d9d-fcdd12a67686",
+              "Id": "76BA8B9A-BDAE-4460-A0C0-A68A8FF3EF6E",
+              "ParentId": "cf9b96f1-54bf-49bd-8c7f-8bf825577961",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:39.71Z",
-              "End": "2026-12-21T21:37:39.713Z"
+              "Start": "2026-12-22T07:28:38.647Z",
+              "End": "2026-12-22T07:28:38.65Z"
             },
             {
-              "Id": "BAA2F07F-AEE6-48A0-AED6-A74A7E862EB0",
-              "ParentId": "1DEEE1BE-D783-4373-8D1A-E6BE6E65159E",
+              "Id": "104AFBC6-1902-4096-8BF0-521506A1E2D5",
+              "ParentId": "76BA8B9A-BDAE-4460-A0C0-A68A8FF3EF6E",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:39.713Z",
-              "End": "2026-12-21T21:37:39.713Z"
+              "Start": "2026-12-22T07:28:38.65Z",
+              "End": "2026-12-22T07:28:38.65Z"
             }
           ]
         },
@@ -43853,8 +43853,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:40.236Z",
-        "rootActivityId": "fe68dc6c-c93f-40d3-9dc2-76e2c49d0fc3",
+        "timestamp": "2026-12-22T07:28:39.298Z",
+        "rootActivityId": "7cb83b45-079a-469d-ad11-65f61acf1d83",
         "descriptor": {
           "Select": [
             {
@@ -43903,38 +43903,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "7cef8153-fee3-4c97-8e1f-6ace145306ac",
+              "Id": "2d0fdfca-b953-4895-a641-dc0f7d249cc8",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:40.2369712Z",
-              "End": "2026-12-21T21:37:40.2682229Z"
+              "Start": "2026-12-22T07:28:39.2988696Z",
+              "End": "2026-12-22T07:28:39.314428Z"
             },
             {
-              "Id": "0385ac3e-dd59-4ded-9f04-6f755bb3cef1",
-              "ParentId": "7cef8153-fee3-4c97-8e1f-6ace145306ac",
+              "Id": "93544aac-d525-4386-b960-2993d23782e0",
+              "ParentId": "2d0fdfca-b953-4895-a641-dc0f7d249cc8",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:40.2369712Z",
-              "End": "2026-12-21T21:37:40.2682229Z",
+              "Start": "2026-12-22T07:28:39.2988696Z",
+              "End": "2026-12-22T07:28:39.314428Z",
               "Metrics": {
                 "RowCount": 7
               }
             },
             {
-              "Id": "90850A7B-512E-4280-895E-42F6793966A3",
-              "ParentId": "0385ac3e-dd59-4ded-9f04-6f755bb3cef1",
+              "Id": "07C3CA62-14CE-496D-A439-E79B38AAEA08",
+              "ParentId": "93544aac-d525-4386-b960-2993d23782e0",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:40.263Z",
-              "End": "2026-12-21T21:37:40.267Z"
+              "Start": "2026-12-22T07:28:39.317Z",
+              "End": "2026-12-22T07:28:39.32Z"
             },
             {
-              "Id": "AFC03551-6E35-4C02-8ABB-B95585D3C0BF",
-              "ParentId": "90850A7B-512E-4280-895E-42F6793966A3",
+              "Id": "DAB886A6-E509-4283-BF8E-84D6F7040210",
+              "ParentId": "07C3CA62-14CE-496D-A439-E79B38AAEA08",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:40.267Z",
-              "End": "2026-12-21T21:37:40.267Z"
+              "Start": "2026-12-22T07:28:39.32Z",
+              "End": "2026-12-22T07:28:39.32Z"
             }
           ]
         },
@@ -49407,8 +49407,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:01.953Z",
-        "rootActivityId": "62896308-178b-4cd6-b01e-3b02e7aa9dbf",
+        "timestamp": "2026-12-22T07:27:49.966Z",
+        "rootActivityId": "bef09023-fed9-4245-a20a-667bfcde8283",
         "descriptor": {
           "Select": [
             {
@@ -49544,38 +49544,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "acd06cf9-3e82-4145-b03c-dcc39698c9b0",
+              "Id": "c60e6749-afa3-4169-8c58-57180b0dae80",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:01.9530726Z",
-              "End": "2026-12-21T21:37:01.9843305Z"
+              "Start": "2026-12-22T07:27:49.9667405Z",
+              "End": "2026-12-22T07:27:49.9979727Z"
             },
             {
-              "Id": "ae8aafe0-6b35-4668-b995-4eee1182fcc7",
-              "ParentId": "acd06cf9-3e82-4145-b03c-dcc39698c9b0",
+              "Id": "1b1c1085-cdf7-4aec-8e37-f6efe1be8f80",
+              "ParentId": "c60e6749-afa3-4169-8c58-57180b0dae80",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:01.9530726Z",
-              "End": "2026-12-21T21:37:01.9687005Z",
+              "Start": "2026-12-22T07:27:49.9667405Z",
+              "End": "2026-12-22T07:27:49.9979727Z",
               "Metrics": {
                 "RowCount": 769
               }
             },
             {
-              "Id": "4178EBAA-BE03-43B8-AC47-0DF39EBA6EAD",
-              "ParentId": "ae8aafe0-6b35-4668-b995-4eee1182fcc7",
+              "Id": "233ACEBF-7DA4-444C-AE68-FC4416C2D1E8",
+              "ParentId": "1b1c1085-cdf7-4aec-8e37-f6efe1be8f80",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:01.973Z",
-              "End": "2026-12-21T21:37:01.977Z"
+              "Start": "2026-12-22T07:27:49.993Z",
+              "End": "2026-12-22T07:27:49.997Z"
             },
             {
-              "Id": "4172DEAF-A55D-4633-824A-1F812D247579",
-              "ParentId": "4178EBAA-BE03-43B8-AC47-0DF39EBA6EAD",
+              "Id": "0E37FFBF-FFCA-41EB-9037-24816B9A3A3A",
+              "ParentId": "233ACEBF-7DA4-444C-AE68-FC4416C2D1E8",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:01.973Z",
-              "End": "2026-12-21T21:37:01.977Z"
+              "Start": "2026-12-22T07:27:49.997Z",
+              "End": "2026-12-22T07:27:49.997Z"
             }
           ]
         },
@@ -54797,8 +54797,8 @@
       "formato_tabular_decodificado": true,
       "aviso_decodificacao": null,
       "resposta_original": {
-        "timestamp": "2026-12-21T21:37:01.343Z",
-        "rootActivityId": "43316ac0-93ff-4e53-9d78-1db392492dec",
+        "timestamp": "2026-12-22T07:27:49.167Z",
+        "rootActivityId": "a1c3872b-4bdf-4ae7-8757-b5c1c84702ef",
         "descriptor": {
           "Select": [
             {
@@ -54813,38 +54813,38 @@
           "Version": "1.0.0",
           "Events": [
             {
-              "Id": "3e25485d-2211-473b-9e5e-03bc1e6b8244",
+              "Id": "968803ef-c992-46e4-b0fd-ea8467d87eab",
               "Name": "Execute Semantic Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:01.3431888Z",
-              "End": "2026-12-21T21:37:01.3744361Z"
+              "Start": "2026-12-22T07:27:49.1679016Z",
+              "End": "2026-12-22T07:27:49.2010166Z"
             },
             {
-              "Id": "00c66e72-9ca4-4d43-a08c-417b92cfdfe2",
-              "ParentId": "3e25485d-2211-473b-9e5e-03bc1e6b8244",
+              "Id": "07a79c62-99fe-4ee1-87b4-a8167077a9f1",
+              "ParentId": "968803ef-c992-46e4-b0fd-ea8467d87eab",
               "Name": "Execute DAX Query",
               "Component": "DSE",
-              "Start": "2026-12-21T21:37:01.3431888Z",
-              "End": "2026-12-21T21:37:01.3744361Z",
+              "Start": "2026-12-22T07:27:49.1679016Z",
+              "End": "2026-12-22T07:27:49.2004872Z",
               "Metrics": {
                 "RowCount": 1
               }
             },
             {
-              "Id": "550D3878-5FD5-4159-A3AA-53CF3A135076",
-              "ParentId": "00c66e72-9ca4-4d43-a08c-417b92cfdfe2",
+              "Id": "5F35E50C-A150-401C-B006-20AC954FFBFA",
+              "ParentId": "07a79c62-99fe-4ee1-87b4-a8167077a9f1",
               "Name": "Execute Query",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:01.373Z",
-              "End": "2026-12-21T21:37:01.377Z"
+              "Start": "2026-12-22T07:27:49.197Z",
+              "End": "2026-12-22T07:27:49.197Z"
             },
             {
-              "Id": "DBE9C723-F315-4A79-8FB5-F902934E5847",
-              "ParentId": "550D3878-5FD5-4159-A3AA-53CF3A135076",
+              "Id": "19F2EF95-16DD-4CE5-AC75-189ED492DFCE",
+              "ParentId": "5F35E50C-A150-401C-B006-20AC954FFBFA",
               "Name": "Serialize Rowset",
               "Component": "AS",
-              "Start": "2026-12-21T21:37:01.377Z",
-              "End": "2026-12-21T21:37:01.377Z"
+              "Start": "2026-12-22T07:27:49.197Z",
+              "End": "2026-12-22T07:27:49.197Z"
             }
           ]
         },
